@@ -1,7 +1,7 @@
 ---
 title: Weihnachtsgans
 cover: ./cover.jpg
-tags: [Dinner, Fleisch, Comfort Food, Protein Power]
+tags: [Dinner, Fleisch, Comfort Food, Protein Power, Hosting]
 keywords: [Papa, Weihnachten]
 duration: 240
 servings: 6

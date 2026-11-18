@@ -1,7 +1,7 @@
 ---
 title: Burrata mit Pesto, Tomaten und Oregano
 cover: ./cover.jpg
-tags: [Lunch, Vegetarisch]
+tags: [Lunch, Vegetarisch, Hosting]
 duration: 10
 servings: 2
 nutrition: { kcal: 530, protein: 18, carbs: 8, fat: 46 }

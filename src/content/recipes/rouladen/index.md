@@ -1,7 +1,7 @@
 ---
 title: Rouladen
 cover: ./cover.jpg
-tags: [Dinner, Fleisch, Comfort Food, Protein Power]
+tags: [Dinner, Fleisch, Comfort Food, Protein Power, Hosting]
 keywords: [Papa]
 duration: 105
 servings: 4

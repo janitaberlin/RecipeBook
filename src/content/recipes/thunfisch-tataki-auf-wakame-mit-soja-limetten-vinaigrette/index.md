@@ -1,7 +1,7 @@
 ---
 title: Thunfisch-Tataki auf Wakame mit Soja-Limetten-Vinaigrette
 cover: ./cover.jpg
-tags: [Healthy, Dinner, Protein Power, Fisch]
+tags: [Healthy, Dinner, Protein Power, Fisch, Hosting]
 keywords: [Leicht]
 duration: 20
 servings: 4

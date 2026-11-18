@@ -1,7 +1,7 @@
 ---
 title: Peach Crumble Cheesecake
 cover: ./cover.jpg
-tags: [Dessert, Vegetarisch]
+tags: [Dessert, Vegetarisch, Hosting]
 duration: 400
 servings: 12
 servingsLabel: Stück

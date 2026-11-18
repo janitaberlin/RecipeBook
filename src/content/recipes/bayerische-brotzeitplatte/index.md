@@ -1,7 +1,7 @@
 ---
 title: Bayerische Brotzeitplatte
 cover: ./cover.jpg
-tags: [Platten, Comfort Food, Fleisch]
+tags: [Platten, Comfort Food, Fleisch, Hosting]
 keywords: [Party]
 duration: 20
 servings: 4

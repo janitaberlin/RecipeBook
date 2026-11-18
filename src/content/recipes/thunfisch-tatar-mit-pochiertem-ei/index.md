@@ -1,7 +1,7 @@
 ---
 title: Thunfisch-Tatar mit pochiertem Ei
 cover: ./cover.jpg
-tags: [Lunch, Fisch, Protein Power]
+tags: [Lunch, Fisch, Protein Power, Hosting]
 duration: 30
 servings: 2
 nutrition: { kcal: 560, protein: 36, carbs: 3, fat: 45 }

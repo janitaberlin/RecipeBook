@@ -1,7 +1,7 @@
 ---
 title: Sommerrollen mit Avocado, Rotkohl, Möhre und Gurke
 cover: ./cover.jpg
-tags: [Healthy, Lunch, Vegetarisch]
+tags: [Healthy, Lunch, Vegetarisch, Hosting]
 duration: 25
 servings: 2
 nutrition: { kcal: 390, protein: 9, carbs: 44, fat: 19 }

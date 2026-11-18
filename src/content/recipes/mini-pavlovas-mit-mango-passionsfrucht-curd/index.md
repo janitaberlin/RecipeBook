@@ -1,7 +1,7 @@
 ---
 title: Mini-Pavlovas mit Mango-Passionsfrucht-Curd
 cover: ./cover.jpg
-tags: [Dessert, Vegetarisch]
+tags: [Dessert, Vegetarisch, Hosting]
 duration: 240
 servings: 10
 servingsLabel: Stück

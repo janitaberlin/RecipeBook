@@ -1,7 +1,7 @@
 ---
 title: Ofen-Rote-Bete auf Burrata mit Fladenbrot
 cover: ./cover.jpg
-tags: [Lunch, Vegetarisch, Protein Power]
+tags: [Lunch, Vegetarisch, Protein Power, Hosting]
 keywords: [Zyklus]
 zyklus: { phase: Periode, grund: "Eisen und Folat aus Roter Bete, Magnesium aus Kürbiskernen." }
 duration: 40

@@ -1,7 +1,7 @@
 ---
 title: Schwarzes Sesam-Eis mit Apfelkompott und Mini-Käsekuchen
 cover: ./cover.jpg
-tags: [Dessert, Vegetarisch]
+tags: [Dessert, Vegetarisch, Hosting]
 duration: 40
 servings: 4
 nutrition: { kcal: 280, protein: 13, carbs: 38, fat: 8 }

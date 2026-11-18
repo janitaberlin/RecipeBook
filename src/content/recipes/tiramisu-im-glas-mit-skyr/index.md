@@ -1,7 +1,7 @@
 ---
 title: Tiramisu im Glas mit Skyr
 cover: ./cover.jpg
-tags: [Dessert, Vegetarisch]
+tags: [Dessert, Vegetarisch, Hosting]
 duration: 15
 servings: 4
 servingsLabel: Gläser

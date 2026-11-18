@@ -1,7 +1,7 @@
 ---
 title: Blitz-Focaccia mit Knoblauch und Rosmarin
 cover: ./cover.jpg
-tags: [Comfort Food, Vegetarisch]
+tags: [Comfort Food, Vegetarisch, Hosting]
 duration: 30
 servings: 4
 servingsLabel: Stück

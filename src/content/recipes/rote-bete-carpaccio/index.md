@@ -1,7 +1,7 @@
 ---
 title: Rote-Bete-Carpaccio
 cover: ./cover.jpg
-tags: [Healthy, Lunch, Vegetarisch]
+tags: [Healthy, Lunch, Vegetarisch, Hosting]
 duration: 5
 servings: 2
 nutrition: { kcal: 175, protein: 12, carbs: 14, fat: 8 }
