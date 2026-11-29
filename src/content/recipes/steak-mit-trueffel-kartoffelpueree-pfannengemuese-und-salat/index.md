@@ -5,7 +5,7 @@ tags: [Dinner, Comfort Food, Fleisch, Protein Power, Hosting]
 duration: 50
 servings: 4
 nutrition: { kcal: 990, protein: 57, carbs: 60, fat: 56 }
-health: ["Immunsystem: Zink aus Rindfleisch und Vitamin C aus Paprika und Kartoffeln", "Blutbildung: Eisen und Vitamin B12 aus Rindfleisch", "Energie: Niacin aus Steak und Champignons", "Muskeln: viel Eiweiß aus Steak", "Zyklus: gut verfügbares Eisen aus Rindfleisch, Vitamin C aus Paprika hilft bei der Aufnahme", "Darm: Ballaststoffe aus Gemüse und Salat", "Knochen: Vitamin D aus Champignons und Calcium aus Milch", "Seele: festliches Essen zum Genießen"]
+health: ["Periode: Eisen aus Steak plus Vitamin C aus Paprika", "Muskeln: viel Eiweiß aus Steak", "Immunsystem: Zink aus Rindfleisch", "Energie: Niacin aus Steak und Champignons", "Darm: Ballaststoffe aus Gemüse und Salat"]
 micros: [{ name: Vitamin K, amount: 85 }, { name: Niacin, amount: 15 }, { name: Zink, amount: 9 }]
 added: 2026-10-17
 ---

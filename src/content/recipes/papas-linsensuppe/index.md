@@ -6,7 +6,7 @@ keywords: [Papa]
 duration: 105
 servings: 4
 nutrition: { kcal: 750, protein: 37, carbs: 62, fat: 35 }
-health: ["Blutbildung: viel Eisen und Folat aus Linsen", "Darm: Ballaststoffe aus Linsen", "Muskeln: Eiweiß aus Linsen und Mettwürstchen", "Zyklus: viel Eisen aus Linsen, wichtig bei der Periode", "Blutzucker: Linsen lassen den Zucker sehr langsam steigen", "Sättigung: Eiweiß und Ballaststoffe halten lange satt", "Energie: Vitamin B1 aus Linsen und Speck", "Seele: Papas Suppe, wärmt von innen"]
+health: ["Periode: viel Eisen aus Linsen", "Darm: Ballaststoffe aus Linsen", "Blutzucker: Linsen lassen ihn ganz langsam steigen", "Muskeln: Eiweiß aus Linsen", "Seele: Papas Suppe, wärmt von innen"]
 micros: [{ name: Folat, amount: 360 }, { name: Eisen, amount: 6.5 }, { name: Zink, amount: 5 }]
 source: Oma Elda
 added: 2026-10-18

@@ -8,7 +8,7 @@ duration: 25
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 265, protein: 6, carbs: 30, fat: 14 }
-health: ["Nerven und Muskeln: Magnesium aus Cashews, Haferflocken und Rohkakao", "Immunsystem: Zink aus Cashews und Haferflocken", "Zellschutz: Polyphenole aus Beeren und Rohkakao", "Blutzucker: ohne Haushaltszucker, Süße aus Datteln", "Darm: Ballaststoffe aus Hafer, Datteln und Beeren", "Stimmung: Rohkakao enthält Magnesium und Flavanole", "Immunsystem: Vitamin C aus Beeren"]
+health: ["Zuckerfrei: Süße aus Datteln", "Nerven: Magnesium aus Cashews und Rohkakao", "Zellschutz: Polyphenole aus Beeren und Kakao", "Immunsystem: Zink und Vitamin C", "Darm: Ballaststoffe aus Hafer und Datteln"]
 micros: [{ name: Magnesium, amount: 83 }, { name: Zink, amount: 1.6 }, { name: Eisen, amount: 2.1 }]
 source: Instagram
 added: 2026-10-17

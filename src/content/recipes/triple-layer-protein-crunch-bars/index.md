@@ -7,7 +7,7 @@ duration: 30
 servings: 6
 servingsLabel: Stück
 nutrition: { kcal: 300, protein: 9, carbs: 18, fat: 19 }
-health: ["Nerven & Muskeln: Magnesium aus Kakao und Mandelmus", "Darm: Ballaststoffe aus Flohsamenschalen", "Sättigung: Eiweiß aus Proteinpulver und Nussmus", "Blutzucker: ohne Haushaltszucker, viel Eiweiß und Ballaststoffe", "Herz: ungesättigte Fette aus Nussmus", "Zellschutz: Flavanole aus Kakao und Zartbitterschokolade", "Stimmung: Magnesium und Kakao bei Lust auf Süßes, etwa vor der Periode"]
+health: ["Muskeln: Eiweiß aus Proteinpulver und Nussmus", "Zuckerfrei: viel Eiweiß statt Zucker", "PMS: Magnesium aus Kakao bei Lust auf Süßes", "Darm: Ballaststoffe aus Flohsamen", "Herz: gute Fette aus Nussmus"]
 micros: [{ name: Magnesium, amount: 90 }, { name: Eisen, amount: 3 }, { name: Vitamin E, amount: 3 }]
 source: Instagram @annrahel
 added: 2026-10-22

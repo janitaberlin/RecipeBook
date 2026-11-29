@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Vegetarisch]
 duration: 10
 servings: 2
 nutrition: { kcal: 490, protein: 16, carbs: 13, fat: 40 }
-health: ["Knochen: Vitamin K aus Rucola und Calcium aus Burrata", "Immunsystem: Vitamin C aus Tomaten", "Herz: Kalium aus Tomaten und ungesättigte Fette aus Olivenöl", "Zellschutz: Lycopin aus Tomaten wird mit Olivenöl besser aufgenommen", "Muskeln: Eiweiß aus Burrata", "Leber: Bitterstoffe aus Rucola", "Blutbildung: Folat aus Rucola"]
+health: ["Zellschutz: Lycopin aus Tomaten, mit Olivenöl noch besser", "Knochen: Vitamin K aus Rucola, Calcium aus Burrata", "Herz: gute Fette aus Olivenöl", "Muskeln: Eiweiß aus Burrata", "Leber: Bitterstoffe aus Rucola"]
 micros: [{ name: Vitamin K, amount: 75 }, { name: Vitamin C, amount: 42 }, { name: Vitamin A, amount: 310 }]
 added: 2026-10-17
 ---

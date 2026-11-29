@@ -5,7 +5,7 @@ tags: [Dinner, Vegetarisch, Protein Power]
 duration: 30
 servings: 2
 nutrition: { kcal: 715, protein: 38, carbs: 70, fat: 31 }
-health: ["Knochen: Calcium aus Tofu", "Blutbildung: Eisen aus Tofu", "Immunsystem: Vitamin C aus Limette und Koriander", "Muskeln: pflanzliches Eiweiß aus Tofu", "Hormone: Soja-Isoflavone werden in Studien mit Vorteilen für Herz und Knochen bei Frauen in Verbindung gebracht", "Immunsystem: Knoblauch und Vitamin C aus Limette", "Energie: mittelkettige Fette aus Kokosmilch", "Nerven und Muskeln: Magnesium aus Tofu"]
+health: ["Muskeln: pflanzliches Eiweiß aus Tofu", "Knochen: Calcium aus Tofu", "Hormone: Soja-Isoflavone für Frauenherz und Knochen", "Periode: Eisen aus Tofu", "Immunsystem: Vitamin C aus Limette"]
 micros: [{ name: Calcium, amount: 600 }, { name: Eisen, amount: 6 }, { name: Magnesium, amount: 120 }]
 source: Instagram
 added: 2026-10-18

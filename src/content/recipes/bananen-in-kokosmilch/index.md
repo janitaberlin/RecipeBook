@@ -6,7 +6,7 @@ keywords: [Thai]
 duration: 15
 servings: 2
 nutrition: { kcal: 380, protein: 4, carbs: 40, fat: 24 }
-health: ["Nerven & Muskeln: Magnesium und Kalium aus Bananen", "Energie: Vitamin B6 aus Bananen", "Knochen: Calcium aus Sesam", "Energie: schnell verfügbare Kohlenhydrate aus Bananen", "Darm: resistente Stärke und Ballaststoffe aus Bananen", "Seele: warmes Dessert ohne Haushaltszucker", "Nerven: Tryptophan aus Bananen und Sesam als Baustein für Serotonin"]
+health: ["Nerven: Magnesium und B6 aus Bananen", "Energie: schnelle Power aus Bananen", "Darm: resistente Stärke aus Bananen", "Knochen: Calcium aus Sesam", "Zuckerfrei: süß ohne Haushaltszucker"]
 micros: [{ name: Vitamin B6, amount: 0.5 }, { name: Kalium, amount: 600 }, { name: Magnesium, amount: 70 }]
 source: Kochkurs Thailand
 added: 2026-10-17

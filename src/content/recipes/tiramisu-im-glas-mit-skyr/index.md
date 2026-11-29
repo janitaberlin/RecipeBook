@@ -6,7 +6,7 @@ duration: 15
 servings: 4
 servingsLabel: Gläser
 nutrition: { kcal: 300, protein: 15, carbs: 28, fat: 13 }
-health: ["Muskeln: Eiweiß aus Skyr", "Knochen: Calcium aus Skyr", "Nerven & Muskeln: Magnesium aus Haferflocken und Kakao", "Blutzucker: ohne Haushaltszucker, gesüßt mit Agavendicksaft", "Leichter: Skyr statt nur Mascarpone, dazu keine Löffelbiskuits", "Konzentration: Koffein aus Espresso", "Zellschutz: Flavanole aus Kakao", "Cholesterin: Beta-Glucan aus Haferflocken"]
+health: ["Muskeln: Eiweiß aus Skyr", "Zuckerfrei: gesüßt mit Agavendicksaft", "Leichter: Skyr statt nur Mascarpone", "Fokus: Espresso macht wach", "Knochen: Calcium aus Skyr"]
 micros: [{ name: Calcium, amount: 180 }, { name: Vitamin B12, amount: 0.8 }, { name: Magnesium, amount: 50 }]
 added: 2026-10-18
 ---

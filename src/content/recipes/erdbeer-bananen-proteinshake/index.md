@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 315, protein: 30, carbs: 44, fat: 2 }
-health: ["Muskeln: Eiweiß aus dem Proteinpulver", "Immunsystem: viel Vitamin C aus Erdbeeren", "Flüssigkeit: Kalium und Elektrolyte aus Kokoswasser und Banane", "Sättigung: viel Eiweiß hält lange satt", "Energie: Kohlenhydrate und Vitamin B6 aus Banane, ideal nach dem Training", "Zellschutz: Polyphenole aus Erdbeeren", "Blutbildung: Folat aus Erdbeeren"]
+health: ["Muskeln: Protein-Boost nach dem Training", "Immunsystem: Vitamin C aus Erdbeeren", "Energie: Banane füllt die Speicher", "Flüssigkeit: Elektrolyte aus Kokoswasser", "Blutbildung: Folat aus Erdbeeren"]
 micros: [{ name: Vitamin C, amount: 95 }, { name: Kalium, amount: 1280 }, { name: Vitamin B6, amount: 0.5 }]
 source: Pinterest
 added: 2026-10-18

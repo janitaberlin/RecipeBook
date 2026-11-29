@@ -7,7 +7,7 @@ zyklus: { phase: Periode, grund: "Eisen aus Kidneybohnen und Zink aus Hähnchen,
 duration: 45
 servings: 4
 nutrition: { kcal: 890, protein: 52, carbs: 76, fat: 42 }
-health: ["Immunsystem: Zink aus Hähnchenschenkeln", "Blutbildung: Eisen aus Kidneybohnen und Kokosmilch", "Energie: Niacin aus Hähnchen", "Entzündungen: Curcumin aus Kurkuma und Gingerole aus Ingwer wirken in Studien entzündungshemmend", "Muskeln: viel Eiweiß aus Hähnchen und Bohnen", "Darm: Ballaststoffe aus Kidneybohnen füttern gute Darmbakterien", "Zyklus: Ingwer linderte in kleinen Studien Regelschmerzen", "Immunsystem: Knoblauch und Vitamin C aus Limette"]
+health: ["Entzündungen: Kurkuma und Ingwer wirken dagegen", "Muskeln: viel Eiweiß aus Hähnchen und Bohnen", "Periode: Eisen aus Kidneybohnen", "Darm: Ballaststoffe aus Kidneybohnen", "Immunsystem: Zink aus Hähnchen, Knoblauch"]
 micros: [{ name: Niacin, amount: 13 }, { name: Vitamin B6, amount: 0.9 }, { name: Zink, amount: 5 }]
 added: 2026-10-17
 ---

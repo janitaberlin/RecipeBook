@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 15, protein: 0, carbs: 3, fat: 0 }
-health: ["Verdauung: Apfelessig und Minze regen die Verdauung an", "Immunsystem: Vitamin C aus Zitrone", "Blutzucker: Apfelessig kann den Anstieg nach dem Essen in Studien leicht dämpfen", "Bauch: Minze wird traditionell gegen Blähungen und Völlegefühl genutzt", "Flüssigkeit: fast ohne Kalorien, hilft beim Trinken über den Tag", "Sättigung: Apfelessig kann etwas länger satt halten"]
+health: ["Blutzucker: Apfelessig hält ihn nach dem Essen ruhiger", "Bauch: Minze gegen Blähungen", "Sättigung: Apfelessig kann länger satt halten", "Immunsystem: Vitamin C aus Zitrone", "Leicht: fast null Kalorien"]
 micros: [{ name: Vitamin C, amount: 20 }, { name: Calcium, amount: 40 }, { name: Eisen, amount: 0.5 }]
 source: Janita
 added: 2026-10-17

@@ -6,7 +6,7 @@ duration: 65
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 305, protein: 7, carbs: 27, fat: 18 }
-health: ["Augen & Haut: Beta-Carotin aus Karotten", "Herz: gute Fette aus Walnüssen und Mandeln", "Blutzucker: ohne Haushaltszucker, gesüßt mit Agavendicksaft", "Gehirn: Omega-3 (ALA) aus Walnüssen", "Muskeln: Eiweiß aus Eiern und Mandeln", "Darm: Ballaststoffe aus Vollkornmehl und Karotten", "Haut: Vitamin E aus Mandeln"]
+health: ["Glow: Beta-Carotin aus Karotten", "Zuckerfrei: gesüßt mit Agavendicksaft", "Gehirn: Omega-3 aus Walnüssen", "Herz: gute Fette aus Nüssen", "Darm: Ballaststoffe aus Vollkorn und Karotten"]
 micros: [{ name: Vitamin A, amount: 210 }, { name: Vitamin E, amount: 2.5 }, { name: Magnesium, amount: 45 }]
 added: 2026-10-18
 ---

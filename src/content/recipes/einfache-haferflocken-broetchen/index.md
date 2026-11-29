@@ -6,7 +6,7 @@ duration: 40
 servings: 8
 servingsLabel: Stück
 nutrition: { kcal: 150, protein: 8, carbs: 21, fat: 3 }
-health: ["Sättigung: Ballaststoffe (Beta-Glucan) aus Haferflocken", "Energie: Vitamin B1 und Magnesium aus Hafer", "Muskeln: Eiweiß aus Quark", "Cholesterin: Beta-Glucan aus Hafer kann den Cholesterinspiegel senken (gut belegt)", "Blutzucker: Hafer lässt den Zucker langsam steigen", "Darm: Ballaststoffe aus Hafer füttern gute Darmbakterien", "Knochen: Calcium aus Quark"]
+health: ["Herz: Hafer-Beta-Glucan senkt Cholesterin", "Blutzucker: Hafer lässt ihn langsam steigen", "Darm: Hafer füttert gute Darmbakterien", "Muskeln: Eiweiß aus Quark", "Energie: B1 und Magnesium aus Hafer"]
 micros: [{ name: Vitamin B1, amount: 0.2 }, { name: Zink, amount: 1.5 }, { name: Magnesium, amount: 48 }]
 source: https://www.kochtrotz.de/rezepte/einfache-haferflocken-broetchen-wahlweise-hefefrei-glutenfrei/
 added: 2026-10-17

@@ -6,7 +6,7 @@ keywords: [Leicht]
 duration: 3
 servings: 1
 nutrition: { kcal: 240, protein: 34, carbs: 21, fat: 2 }
-health: ["Muskeln: viel Eiweiß aus Magerquark und dem Pflanzenprotein im Pulver", "Energie: Vitamin B12 aus Quark und Rote Kraft, dazu Koffein aus Guarana und Grüntee", "Blutgefäße: Nitrat aus Rote Bete unterstützt die Durchblutung", "Knochen: Calcium aus Quark", "Leicht: viel Eiweiß bei wenig Fett", "Sättigung: Quark hält besonders lange satt (Casein)", "Training: Rote-Bete-Nitrat kann die Ausdauer in Studien leicht verbessern"]
+health: ["Muskeln: viel Eiweiß aus Quark", "Energie: B12 und ein Koffein-Kick", "Durchblutung: Nitrat aus Rote Bete", "Sättigung: Quark hält besonders lange satt", "Knochen: Calcium aus Quark"]
 micros: [{ name: Vitamin B12, amount: 3.7 }, { name: Calcium, amount: 300 }, { name: Vitamin B2, amount: 0.75 }]
 source: Alpha Foods
 added: 2026-10-18

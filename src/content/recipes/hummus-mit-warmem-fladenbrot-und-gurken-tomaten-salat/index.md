@@ -5,7 +5,7 @@ tags: [Lunch, Vegetarisch, Hosting]
 duration: 20
 servings: 4
 nutrition: { kcal: 665, protein: 22, carbs: 73, fat: 28 }
-health: ["Darm: Ballaststoffe aus Kichererbsen", "Blutbildung: Folat und Eisen aus Kichererbsen und Tahin", "Energie: Vitamin B1 aus Tahin und Kichererbsen", "Muskeln: pflanzliches Eiweiß aus Kichererbsen", "Blutzucker: Kichererbsen lassen den Zucker langsam steigen", "Herz: ungesättigte Fette aus Olivenöl und Tahin", "Knochen: Calcium aus Tahin", "Immunsystem: Vitamin C aus Zitrone, Tomaten und Petersilie"]
+health: ["Muskeln: pflanzliches Eiweiß aus Kichererbsen", "Darm: Ballaststoffe aus Kichererbsen", "Periode: Eisen aus Kichererbsen und Tahin", "Blutzucker: Kichererbsen lassen ihn langsam steigen", "Herz: gute Fette aus Olivenöl und Tahin"]
 micros: [{ name: Vitamin K, amount: 118 }, { name: Folat, amount: 260 }, { name: Vitamin B1, amount: 0.5 }]
 added: 2026-10-17
 ---

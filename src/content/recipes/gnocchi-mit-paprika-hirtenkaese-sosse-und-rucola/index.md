@@ -5,7 +5,7 @@ tags: [Lunch, Dinner, Comfort Food, Vegetarisch]
 duration: 15
 servings: 2
 nutrition: { kcal: 610, protein: 16, carbs: 93, fat: 18 }
-health: ["Immunsystem: viel Vitamin C aus Paprika", "Knochen: Vitamin K aus Rucola", "Augen und Haut: Vitamin A aus Paprika", "Knochen: Calcium aus Hirtenkäse", "Muskeln: Eiweiß aus Hirtenkäse", "Leber: Bitterstoffe aus Rucola regen die Verdauung an", "Zellschutz: Carotinoide aus gerösteter Paprika", "Blutbildung: Folat aus Rucola"]
+health: ["Immunsystem: viel Vitamin C aus Paprika", "Glow: Vitamin A aus Paprika", "Knochen: Calcium aus Hirtenkäse, Vitamin K aus Rucola", "Muskeln: Eiweiß aus Hirtenkäse", "Leber: Bitterstoffe aus Rucola"]
 micros: [{ name: Vitamin C, amount: 78 }, { name: Vitamin K, amount: 27 }, { name: Vitamin A, amount: 220 }]
 source: Janita
 added: 2026-10-17

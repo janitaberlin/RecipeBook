@@ -6,7 +6,7 @@ duration: 240
 servings: 10
 servingsLabel: Stück
 nutrition: { kcal: 225, protein: 3, carbs: 36, fat: 7 }
-health: ["Herz: einfach ungesättigte Fette aus Olivenöl", "Haut: Beta-Carotin und Vitamin C aus Mango und Passionsfrucht", "Leicht: Baiser aus Eiweiß, fast ohne Fett", "Blutzucker: Kokosblütenzucker und Agavendicksaft statt Haushaltszucker", "Immunsystem: Vitamin C aus Passionsfrucht, Mango und Zitrone", "Darm: Ballaststoffe aus Passionsfrucht", "Gehirn: Cholin aus Eigelb"]
+health: ["Glow: Beta-Carotin und Vitamin C aus Mango", "Immunsystem: Vitamin C aus Passionsfrucht", "Leicht: Baiser fast ohne Fett", "Zuckerärmer: Kokosblütenzucker und Agavendicksaft", "Herz: gutes Fett aus Olivenöl"]
 micros: [{ name: Vitamin A, amount: 40 }, { name: Vitamin C, amount: 6 }, { name: Vitamin E, amount: 0.9 }]
 source: Instagram @caitlinjesson
 added: 2026-11-08

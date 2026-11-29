@@ -5,7 +5,7 @@ tags: [Healthy, Vegetarisch]
 duration: 5
 servings: 1
 nutrition: { kcal: 550, protein: 21, carbs: 30, fat: 38 }
-health: ["Immunsystem: viel Vitamin C aus Kiwi und Erdbeeren", "Stress & Nerven: Magnesium aus Kakaonibs und Nüssen", "Knochen: Calcium aus griechischem Joghurt", "Muskeln: viel Eiweiß aus griechischem Joghurt", "Darm: Joghurtkulturen und Ballaststoffe aus Kiwi", "Schlaf: Kiwi wurde in kleinen Studien mit besserem Schlaf in Verbindung gebracht", "Zellschutz: Flavanole aus Kakaonibs", "Herz: ungesättigte Fette aus Nüssen"]
+health: ["Immunsystem: Vitamin-C-Bombe Kiwi und Erdbeeren", "Muskeln: viel Eiweiß aus griechischem Joghurt", "Darm: Joghurtkulturen und Kiwi", "Nerven: Magnesium aus Kakaonibs und Nüssen", "Schlaf: Kiwi wird mit besserem Schlaf verbunden"]
 micros: [{ name: Vitamin C, amount: 115 }, { name: Vitamin K, amount: 30 }, { name: Vitamin B2, amount: 0.4 }]
 added: 2026-10-17
 ---

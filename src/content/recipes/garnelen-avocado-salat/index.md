@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Fisch]
 duration: 25
 servings: 2
 nutrition: { kcal: 560, protein: 28, carbs: 33, fat: 35 }
-health: ["Augen: Beta-Carotin aus Möhre", "Immunsystem: Selen aus Garnelen", "Herz: ungesättigte Fette aus Avocado und Olivenöl", "Muskeln: mageres Eiweiß aus Garnelen", "Schilddrüse: Jod und Selen aus Garnelen", "Blutbildung: Folat aus Avocado und Salat", "Immunsystem: Vitamin C aus Zitrone und Tomaten", "Darm: Ballaststoffe aus Gemüse und Mais"]
+health: ["Muskeln: mageres Eiweiß aus Garnelen", "Schilddrüse: Jod und Selen aus Garnelen", "Herz: gute Fette aus Avocado", "Glow: Beta-Carotin aus Möhre", "Blutbildung: Folat aus Avocado und Salat"]
 micros: [{ name: Vitamin K, amount: 90 }, { name: Selen, amount: 40 }, { name: Vitamin A, amount: 450 }]
 added: 2026-10-17
 ---

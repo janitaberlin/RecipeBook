@@ -6,7 +6,7 @@ keywords: [Detox, Leicht]
 duration: 25
 servings: 2
 nutrition: { kcal: 290, protein: 21, carbs: 18, fat: 13 }
-health: ["Immunsystem: sehr viel Vitamin C aus Brokkoli", "Muskeln: Eiweiß aus gekörntem Frischkäse", "Blut und Knochen: Vitamin K aus Brokkoli", "Zellschutz: Sulforaphan aus Brokkoli wird in Studien zur Entgiftung der Leber untersucht", "Hormone: Brokkoli unterstützt den Östrogenabbau in der Leber (Indol-3-Carbinol)", "Darm: Ballaststoffe aus Brokkoli und Zucchini", "Leicht: viel Eiweiß bei wenig Kalorien", "Blutbildung: Folat aus Brokkoli"]
+health: ["Hormone: Brokkoli hilft der Leber beim Östrogenabbau", "Immunsystem: Vitamin-C-Bombe Brokkoli", "Muskeln: Eiweiß aus gekörntem Frischkäse", "Leicht: viel Eiweiß, wenig Kalorien", "Darm: Ballaststoffe aus Gemüse"]
 micros: [{ name: Vitamin C, amount: 140 }, { name: Vitamin K, amount: 200 }, { name: Folat, amount: 160 }]
 added: 2026-10-17
 ---

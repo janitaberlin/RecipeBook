@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Vegetarisch, Hosting]
 duration: 25
 servings: 2
 nutrition: { kcal: 390, protein: 9, carbs: 44, fat: 19 }
-health: ["Augen: Beta-Carotin aus Möhre", "Immunsystem: Vitamin C aus Rotkohl und Limette", "Herz: ungesättigte Fettsäuren aus Avocado und Erdnüssen", "Zellschutz: Anthocyane aus Rotkohl", "Leicht: frisches Gemüse, nicht frittiert", "Darm: Ballaststoffe aus Rohkost", "Flüssigkeit: Gurke besteht fast nur aus Wasser", "Bauch: Minze wird traditionell gegen Blähungen genutzt"]
+health: ["Glow: Beta-Carotin aus Möhre", "Zellschutz: Anthocyane aus Rotkohl", "Herz: gute Fette aus Avocado und Erdnüssen", "Immunsystem: Vitamin C aus Rotkohl und Limette", "Leicht: frisch statt frittiert"]
 micros: [{ name: Vitamin K, amount: 44 }, { name: Vitamin A, amount: 330 }, { name: Vitamin C, amount: 36 }]
 added: 2026-10-17
 ---

@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Protein Power, Fisch, Hosting]
 duration: 20
 servings: 2
 nutrition: { kcal: 600, protein: 41, carbs: 8, fat: 44 }
-health: ["Immunsystem: Selen aus Thunfisch", "Energie: Niacin und Vitamin B6 aus Thunfisch", "Muskeln: Eiweiß aus Thunfisch und Joghurt", "Gehirn: Omega-3-Fettsäuren aus Thunfisch", "Entzündungen: Curcumin aus Kurkuma im Dip", "Knochen: Calcium aus Sesam und Joghurt", "Leicht: Thunfisch ist mager und eiweißreich", "Immunsystem: Vitamin C aus Kresse und Zitrone"]
+health: ["Muskeln: viel Eiweiß aus Thunfisch und Joghurt", "Gehirn: Omega-3 aus Thunfisch", "Schilddrüse: Selen aus Thunfisch", "Entzündungen: Kurkuma im Dip", "Knochen: Calcium aus Sesam"]
 micros: [{ name: Niacin, amount: 27 }, { name: Selen, amount: 135 }, { name: Vitamin B6, amount: 1.4 }]
 added: 2026-10-17
 ---

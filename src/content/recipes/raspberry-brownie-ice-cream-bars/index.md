@@ -6,7 +6,7 @@ duration: 20
 servings: 6
 servingsLabel: Stück
 nutrition: { kcal: 195, protein: 8, carbs: 13, fat: 11 }
-health: ["Darm: Ballaststoffe aus Himbeeren, Hafer und Flohsamenschalen", "Zellschutz: Antioxidantien aus Himbeeren und Kakao", "Nerven & Muskeln: Magnesium aus Kakao", "Blutzucker: ohne Haushaltszucker, viel Ballaststoffe", "Muskeln: Eiweiß aus Proteinpulver", "Immunsystem: Vitamin C aus Himbeeren", "Stimmung: Kakao-Flavanole und Magnesium", "Sättigung: Flohsamenschalen quellen auf"]
+health: ["Zuckerfrei: viel Ballaststoffe statt Zucker", "Darm: Himbeeren, Hafer und Flohsamen", "Zellschutz: Himbeeren und Kakao", "Nerven: Magnesium aus Kakao", "Muskeln: Eiweiß aus Proteinpulver"]
 micros: [{ name: Magnesium, amount: 80 }, { name: Eisen, amount: 3 }, { name: Vitamin C, amount: 9 }]
 source: Instagram @annrahel
 added: 2026-10-22

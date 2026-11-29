@@ -6,7 +6,7 @@ keywords: [Papa]
 duration: 35
 servings: 4
 nutrition: { kcal: 515, protein: 26, carbs: 19, fat: 37 }
-health: ["Blutbildung: Eisen und Vitamin B12 aus Rindfleisch", "Immunsystem: Zink aus Rindfleisch", "Muskeln: viel Eiweiß aus Hackfleisch", "Zyklus: gut verfügbares Eisen aus Rindfleisch, wichtig bei der Periode", "Darm: Zwiebeln und Lauch liefern Inulin für gute Darmbakterien", "Zellschutz: Quercetin aus Zwiebeln und Lycopin aus Tomatenmark", "Seele: wärmender Eintopf"]
+health: ["Periode: Eisen aus Rindfleisch, super verfügbar", "Muskeln: viel Eiweiß aus Hack", "Immunsystem: Zink aus Rindfleisch", "Darm: Zwiebeln und Lauch füttern gute Bakterien", "Seele: wärmender Eintopf"]
 micros: [{ name: Vitamin B12, amount: 2.5 }, { name: Zink, amount: 6 }, { name: Eisen, amount: 3 }]
 source: Oma Elda
 added: 2026-10-18

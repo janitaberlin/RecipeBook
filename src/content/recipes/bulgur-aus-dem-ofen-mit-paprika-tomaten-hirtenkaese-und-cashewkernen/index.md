@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Vegetarisch]
 duration: 40
 servings: 4
 nutrition: { kcal: 400, protein: 13, carbs: 43, fat: 18 }
-health: ["Immunsystem: viel Vitamin C aus Paprika und Tomaten", "Nerven und Muskeln: Magnesium aus Bulgur und Cashewkernen", "Darm: Ballaststoffe aus Bulgur", "Zellschutz: Lycopin aus gegarten Tomaten ist besonders gut verfügbar", "Knochen: Calcium aus Hirtenkäse", "Sättigung: Vollkorn-Bulgur lässt den Blutzucker langsam steigen", "Herz: ungesättigte Fette aus Olivenöl und Cashews"]
+health: ["Immunsystem: viel Vitamin C aus Paprika", "Nerven: Magnesium aus Bulgur und Cashews", "Blutzucker: Vollkorn lässt ihn langsam steigen", "Zellschutz: Lycopin aus Ofentomaten", "Knochen: Calcium aus Hirtenkäse"]
 micros: [{ name: Vitamin C, amount: 120 }, { name: Magnesium, amount: 112 }, { name: Vitamin E, amount: 2.8 }]
 source: https://thehappyfoodie.co.uk/recipes/bulgur-wheat-with-roasted-red-peppers-tomatoes-feta-and-pine-nuts
 added: 2026-10-17

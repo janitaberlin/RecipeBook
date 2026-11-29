@@ -6,7 +6,7 @@ duration: 15
 servings: 4
 servingsLabel: Tassen
 nutrition: { kcal: 395, protein: 14, carbs: 62, fat: 12 }
-health: ["Darm: Ballaststoffe und Sorbit aus Trockenpflaumen", "Knochen: Vitamin K aus Trockenpflaumen und Calcium aus Skyr", "Muskeln: Eiweiß aus Skyr und Ei", "Blutzucker: ohne Haushaltszucker, Zimt kann den Anstieg in Studien leicht dämpfen", "Knochen: Trockenpflaumen werden in Studien mit besserer Knochendichte bei Frauen in Verbindung gebracht", "Wohlbefinden: warmes Dessert mit Zimt"]
+health: ["Darm: Trockenpflaumen bringen alles in Schwung", "Knochen: Pflaumen und Skyr für starke Knochen", "Muskeln: Eiweiß aus Skyr und Ei", "Blutzucker: Zimt hält ihn ruhiger", "Zuckerfrei: gesüßt mit Honig und Pflaumen"]
 micros: [{ name: Vitamin K, amount: 30 }, { name: Magnesium, amount: 58 }, { name: Kalium, amount: 500 }]
 source: Jamies 30-Minuten-Menüs, S. 78
 added: 2026-10-17

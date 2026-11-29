@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Vegetarisch]
 duration: 10
 servings: 2
 nutrition: { kcal: 510, protein: 20, carbs: 25, fat: 37 }
-health: ["Knochen: Calcium aus Hirtenkäse und Vitamin K aus Rucola", "Wasserhaushalt: viel Flüssigkeit und Kalium aus Wassermelone", "Nerven und Muskeln: Magnesium aus Kürbis- und Sonnenblumenkernen", "Zellschutz: Lycopin aus Wassermelone", "Muskeln: Citrullin aus Wassermelone kann Muskelkater in Studien lindern", "Zyklus: Magnesium und Zink aus Kürbiskernen, Magnesium kann bei PMS helfen", "Haut: Vitamin E aus Sonnenblumenkernen", "Bauch: Minze wird traditionell gegen Blähungen genutzt"]
+health: ["Flüssigkeit: Wassermelone hydriert", "PMS: Magnesium und Zink aus Kürbiskernen", "Knochen: Calcium aus Hirtenkäse, Vitamin K aus Rucola", "Zellschutz: Lycopin aus Wassermelone", "Glow: Vitamin E aus Sonnenblumenkernen"]
 micros: [{ name: Calcium, amount: 410 }, { name: Vitamin K, amount: 45 }, { name: Magnesium, amount: 95 }]
 source: Janita
 added: 2026-10-17

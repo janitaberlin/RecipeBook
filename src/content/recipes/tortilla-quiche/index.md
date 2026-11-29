@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Vegetarisch, Protein Power]
 duration: 35
 servings: 2
 nutrition: { kcal: 535, protein: 34, carbs: 22, fat: 33 }
-health: ["Haut & Haare: Biotin und Vitamin B2 aus Eiern", "Knochen: Calcium aus Ricotta und Parmesan", "Muskeln: Eiweiß aus Eiern und Ricotta", "Gehirn: Cholin aus Eiern", "Darm: Ballaststoffe aus dem Vollkorn-Wrap", "Herz: ungesättigte Fette aus Oliven und Olivenöl", "Knochen: Vitamin D aus Eigelb und Champignons", "Zellschutz: Lycopin aus Tomaten"]
+health: ["Muskeln: Eiweiß aus Eiern und Ricotta", "Glow: Biotin und B2 aus Eiern für Haut und Haare", "Knochen: Calcium aus Ricotta und Parmesan", "Gehirn: Cholin aus Eiern", "Darm: Ballaststoffe aus dem Vollkorn-Wrap"]
 micros: [{ name: Vitamin B2, amount: 0.9 }, { name: Biotin, amount: 25 }, { name: Vitamin A, amount: 330 }]
 source: Instagram @jshealth
 added: 2026-10-17

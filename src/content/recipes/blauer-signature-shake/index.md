@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 275, protein: 31, carbs: 25, fat: 6 }
-health: ["Muskeln: Eiweiß aus Proteinpulver und Joghurt", "Immunsystem: Vitamin C aus Ananas und Mango", "Knochen: Calcium aus Joghurt und angereichertem Kokosdrink", "Darm: Joghurtkulturen für die Darmflora", "Verdauung: Bromelain aus Ananas", "Haut und Augen: Beta-Carotin aus Mango", "Zellschutz: Phycocyanin aus blauer Spirulina wirkt antioxidativ"]
+health: ["Muskeln: Eiweiß aus Proteinpulver und Joghurt", "Darm: Joghurtkulturen", "Verdauung: Bromelain aus Ananas", "Glow: Beta-Carotin aus Mango", "Zellschutz: blaue Spirulina wirkt antioxidativ"]
 micros: [{ name: Calcium, amount: 500 }, { name: Vitamin C, amount: 60 }, { name: Vitamin B12, amount: 1.2 }]
 source: Casa Corpo
 added: 2026-10-18

@@ -5,7 +5,7 @@ tags: [Lunch, Fisch, Protein Power, Hosting]
 duration: 30
 servings: 2
 nutrition: { kcal: 560, protein: 36, carbs: 3, fat: 45 }
-health: ["Herz & Gehirn: Omega-3 aus Thunfisch", "Muskeln: viel Eiweiß aus Thunfisch und Ei", "Schilddrüse: Selen aus Thunfisch", "Gehirn: Cholin aus Eiern", "Leicht: Staudensellerie und Thunfisch liefern viel Eiweiß bei wenig Kalorien", "Immunsystem: Vitamin D und Selen", "Stoffwechsel: Chili aus Togarashi"]
+health: ["Gehirn: Omega-3 aus Thunfisch, Cholin aus Ei", "Muskeln: viel Eiweiß aus Thunfisch und Ei", "Schilddrüse: Selen aus Thunfisch", "Knochen: Vitamin D aus Ei", "Stoffwechsel: Togarashi heizt ein"]
 micros: [{ name: Vitamin B12, amount: 9 }, { name: Selen, amount: 95 }, { name: Vitamin D, amount: 6 }]
 source: Ilona
 added: 2026-10-18

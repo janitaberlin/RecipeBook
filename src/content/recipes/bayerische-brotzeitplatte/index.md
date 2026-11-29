@@ -6,7 +6,7 @@ keywords: [Party]
 duration: 20
 servings: 4
 nutrition: { kcal: 655, protein: 27, carbs: 63, fat: 31 }
-health: ["Knochen: Calcium aus Camembert", "Darm: Ballaststoffe aus Radieschen und Rettich", "Muskeln: Eiweiß aus Käse und Aufschnitt", "Bauch: Kümmel wird traditionell gegen Blähungen genutzt", "Immunsystem: Vitamin C aus Radieschen, Rettich und Schnittlauch", "Darm: Senföle aus Rettich und Radieschen werden traditionell für die Verdauung genutzt"]
+health: ["Knochen: Calcium aus Camembert", "Muskeln: Eiweiß aus Käse und Aufschnitt", "Bauch: Kümmel gegen Blähungen", "Immunsystem: Vitamin C aus Radieschen und Rettich", "Darm: Ballaststoffe aus Rettich"]
 micros: [{ name: Calcium, amount: 250 }, { name: Vitamin B12, amount: 1.2 }, { name: Vitamin C, amount: 25 }]
 added: 2026-10-18
 ---

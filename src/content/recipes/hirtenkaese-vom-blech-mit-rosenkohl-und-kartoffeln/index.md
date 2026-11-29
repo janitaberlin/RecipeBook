@@ -5,7 +5,7 @@ tags: [Dinner, Healthy, Vegetarisch, Protein Power]
 duration: 45
 servings: 4
 nutrition: { kcal: 770, protein: 36, carbs: 53, fat: 46 }
-health: ["Immunsystem: viel Vitamin C aus Rosenkohl und Kartoffeln", "Knochen: Vitamin K aus Rosenkohl und Calcium aus Hirtenkäse", "Blutbildung: Folat aus Rosenkohl", "Hormone: Rosenkohl unterstützt wie Brokkoli den Östrogenabbau in der Leber", "Muskeln: Eiweiß aus Hirtenkäse und Frischkäse", "Haut: Vitamin E aus Sonnenblumenkernen", "Darm: viele Ballaststoffe aus Rosenkohl", "Zellschutz: Quercetin aus roten Zwiebeln"]
+health: ["Hormone: Rosenkohl hilft der Leber beim Östrogenabbau", "Immunsystem: viel Vitamin C aus Rosenkohl", "Knochen: Calcium aus Hirtenkäse, Vitamin K aus Rosenkohl", "Muskeln: Eiweiß aus Hirtenkäse und Frischkäse", "Darm: Ballaststoffe aus Rosenkohl"]
 micros: [{ name: Vitamin K, amount: 300 }, { name: Vitamin C, amount: 190 }, { name: Folat, amount: 200 }]
 added: 2026-10-17
 ---

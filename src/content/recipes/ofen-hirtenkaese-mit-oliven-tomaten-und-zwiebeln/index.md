@@ -5,7 +5,7 @@ tags: [Lunch, Dinner, Vegetarisch]
 duration: 30
 servings: 2
 nutrition: { kcal: 630, protein: 23, carbs: 37, fat: 42 }
-health: ["Knochen: Calcium aus Hirtenkäse", "Herz: einfach ungesättigte Fette aus Oliven und Olivenöl", "Immunsystem: Vitamin C aus Tomaten", "Zellschutz: Lycopin aus gegarten Tomaten und Polyphenole aus Oliven", "Muskeln: Eiweiß aus Hirtenkäse", "Darm: Sauerteigbrot ist oft besser verträglich, Zwiebeln liefern Inulin für gute Darmbakterien", "Atemwege: Thymian und Oregano werden traditionell bei Erkältung genutzt"]
+health: ["Herz: gute Fette aus Oliven und Olivenöl", "Zellschutz: Lycopin aus Ofentomaten", "Knochen: Calcium aus Hirtenkäse", "Muskeln: Eiweiß aus Hirtenkäse", "Darm: Zwiebeln füttern gute Bakterien"]
 micros: [{ name: Calcium, amount: 500 }, { name: Vitamin B12, amount: 1.1 }, { name: Vitamin E, amount: 3 }]
 added: 2026-10-18
 ---

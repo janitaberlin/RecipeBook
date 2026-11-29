@@ -6,7 +6,7 @@ keywords: [Shake]
 duration: 5
 servings: 2
 nutrition: { kcal: 355, protein: 3, carbs: 67, fat: 11 }
-health: ["Herz & Blutdruck: viel Kalium aus Avocado, Datteln und Kokoswasser", "Immunsystem: Vitamin C aus Ananas", "Energie: natürliche Süße aus Datteln", "Blutbildung: Folat aus Spinat und Avocado", "Knochen: Vitamin K aus Spinat", "Verdauung: Bromelain aus Ananas und Ballaststoffe aus Apfel und Datteln", "Haut: Vitamin E aus Avocado", "Flüssigkeit: Elektrolyte aus Kokoswasser"]
+health: ["Blutbildung: Folat aus Spinat und Avocado", "Herz: Kalium aus Avocado, Datteln und Kokoswasser", "Immunsystem: Vitamin C aus Ananas", "Verdauung: Bromelain aus Ananas", "Knochen: Vitamin K aus Spinat"]
 micros: [{ name: Kalium, amount: 1240 }, { name: Vitamin C, amount: 47 }, { name: Folat, amount: 95 }]
 source: nutribullet
 added: 2026-10-18

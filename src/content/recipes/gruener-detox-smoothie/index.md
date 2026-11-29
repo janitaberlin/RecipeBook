@@ -6,7 +6,7 @@ keywords: [Detox]
 duration: 5
 servings: 2
 nutrition: { kcal: 85, protein: 2, carbs: 17, fat: 1 }
-health: ["Blut und Knochen: viel Vitamin K aus Spinat", "Immunsystem: Vitamin C aus Zitrone und Apfel", "Verdauung: Ingwer und Ballaststoffe aus Apfel und Gurke", "Übelkeit: Ingwer lindert Übelkeit, gut untersucht", "Entzündungen: Gingerole aus Ingwer wirken entzündungshemmend", "Flüssigkeit: Gurke besteht fast nur aus Wasser", "Leicht: sehr wenig Kalorien", "Blutbildung: Folat aus Spinat"]
+health: ["Verdauung: Ingwer und Ballaststoffe aus Apfel", "Übelkeit: Ingwer hilft nachweislich", "Knochen: viel Vitamin K aus Spinat", "Immunsystem: Vitamin C aus Zitrone", "Leicht: kaum Kalorien, viel Grün"]
 micros: [{ name: Vitamin K, amount: 145 }, { name: Folat, amount: 65 }, { name: Vitamin C, amount: 30 }]
 added: 2026-10-17
 ---

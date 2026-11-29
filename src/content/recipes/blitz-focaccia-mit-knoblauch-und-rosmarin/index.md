@@ -6,7 +6,7 @@ duration: 30
 servings: 4
 servingsLabel: Stück
 nutrition: { kcal: 470, protein: 12, carbs: 58, fat: 21 }
-health: ["Herz: einfach ungesättigte Fette aus Olivenöl", "Knochen: Calcium aus Joghurt", "Immunsystem: Knoblauch enthält Allicin, das antibakteriell wirkt", "Zellschutz: Rosmarin und Olivenöl enthalten Polyphenole", "Muskeln: Eiweiß aus griechischem Joghurt", "Seele: frisch gebackenes Brot zum Teilen"]
+health: ["Herz: gutes Fett aus Olivenöl", "Immunsystem: Knoblauch wirkt antibakteriell", "Zellschutz: Polyphenole aus Rosmarin", "Muskeln: Eiweiß aus Joghurt", "Knochen: Calcium aus Joghurt"]
 micros: [{ name: Calcium, amount: 80 }, { name: Vitamin E, amount: 1.8 }, { name: Folat, amount: 25 }]
 added: 2026-11-08
 ---

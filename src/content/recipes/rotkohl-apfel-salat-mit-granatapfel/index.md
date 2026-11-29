@@ -6,7 +6,7 @@ keywords: [Detox]
 duration: 15
 servings: 6
 nutrition: { kcal: 270, protein: 7, carbs: 23, fat: 16 }
-health: ["Immunsystem: viel Vitamin C aus Rotkohl", "Knochen: Vitamin K aus Rotkohl und Granatapfel", "Darm: Ballaststoffe aus Rotkohl und Äpfeln", "Zellschutz: Anthocyane aus Rotkohl und Polyphenole aus Granatapfel", "Hormone: Rotkohl unterstützt wie Brokkoli den Östrogenabbau in der Leber", "Knochen: Calcium aus Hirtenkäse", "Leicht: viel Volumen bei wenig Kalorien"]
+health: ["Immunsystem: viel Vitamin C aus Rotkohl", "Zellschutz: Anthocyane aus Rotkohl", "Hormone: Rotkohl hilft der Leber beim Östrogenabbau", "Darm: Ballaststoffe aus Rotkohl und Äpfeln", "Knochen: Vitamin K aus Rotkohl"]
 micros: [{ name: Vitamin K, amount: 67 }, { name: Vitamin C, amount: 100 }, { name: Vitamin B6, amount: 0.35 }]
 source: Janita
 added: 2026-10-17

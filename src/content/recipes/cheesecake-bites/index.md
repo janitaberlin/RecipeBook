@@ -6,7 +6,7 @@ duration: 10
 servings: 6
 servingsLabel: Stück
 nutrition: { kcal: 85, protein: 5, carbs: 3, fat: 6 }
-health: ["Knochen: Calcium aus Skyr", "Muskeln: Eiweiß aus Skyr", "Nerven: Magnesium aus Zartbitterschokolade", "Blutzucker: ohne Haushaltszucker, viel Eiweiß", "Zellschutz: Flavanole aus Zartbitterschokolade", "Sättigung: Eiweiß als süßer Snack, der satt macht", "Darm: Skyr ist ein fermentiertes Milchprodukt"]
+health: ["Muskeln: viel Eiweiß aus Skyr", "Zuckerfrei: süß ohne Haushaltszucker", "Knochen: Calcium aus Skyr", "Nerven: Magnesium aus Zartbitterschokolade", "Sättigung: der Snack, der satt macht"]
 micros: [{ name: Calcium, amount: 30 }, { name: Magnesium, amount: 25 }, { name: Eisen, amount: 1 }]
 source: Instagram @annrahel
 added: 2026-10-22

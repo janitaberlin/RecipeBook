@@ -6,7 +6,7 @@ duration: 5
 servings: 1
 servingsLabel: Portion
 nutrition: { kcal: 400, protein: 11, carbs: 47, fat: 17 }
-health: ["Herz: ungesättigte Fette und Kalium aus Avocado", "Darm: Ballaststoffe aus Vollkornbrot", "Haut: Lycopin aus Tomaten", "Sättigung: Ballaststoffe und gesunde Fette halten lange satt", "Blutbildung: Folat aus Avocado", "Immunsystem: Vitamin C aus Tomate und Zitrone", "Haut: Vitamin E aus Avocado"]
+health: ["Herz: gute Fette und Kalium aus Avocado", "Darm: Ballaststoffe aus Vollkorn", "Glow: Lycopin aus Tomaten, Vitamin E aus Avocado", "Blutbildung: Folat aus Avocado", "Sättigung: hält bis mittags"]
 micros: [{ name: Kalium, amount: 1000 }, { name: Folat, amount: 140 }, { name: Magnesium, amount: 120 }]
 added: 2026-10-17
 ---

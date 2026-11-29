@@ -6,7 +6,7 @@ keywords: [Party, Grillen, Papa]
 duration: 45
 servings: 6
 nutrition: { kcal: 490, protein: 21, carbs: 46, fat: 26 }
-health: ["Nerven & Muskeln: Kalium aus Kartoffeln", "Muskeln: Eiweiß aus Eiern und Schinken", "Immunsystem: Vitamin C aus Kartoffeln und Petersilie", "Darm: kalte Kartoffeln bilden resistente Stärke, die gute Darmbakterien füttert", "Gehirn: Cholin aus Eiern", "Sättigung: Kartoffeln haben eine hohe Sättigungswirkung", "Seele: Papas Rezept mit Erinnerungen"]
+health: ["Muskeln: Kalium aus Kartoffeln", "Darm: kalte Kartoffeln liefern resistente Stärke", "Gehirn: Cholin aus Eiern", "Immunsystem: Vitamin C aus Kartoffeln und Petersilie", "Seele: Papas Rezept"]
 micros: [{ name: Kalium, amount: 900 }, { name: Vitamin B6, amount: 0.6 }, { name: Vitamin C, amount: 25 }]
 source: Oma Elda
 added: 2026-10-18

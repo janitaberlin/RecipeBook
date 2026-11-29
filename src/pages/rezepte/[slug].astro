@@ -128,8 +128,8 @@ const jsonLd = {
         </dl>
       </section>
       {d.health.length > 0 && (
-        <section class="health" aria-label="Gut für">
-          <p class="nutrition-title">Gut für</p>
+        <section class="health" aria-label="Healthy, weil">
+          <p class="nutrition-title health-title">HEALTHY, weil:</p>
           <ul class="health-list">
             {d.health.map((h) => {
               const i = h.indexOf(':');
@@ -161,7 +161,7 @@ const jsonLd = {
         <button type="button" class="servings-btn" data-step="1" aria-label="Eine Portion mehr">+</button>
         <button type="button" class="servings-reset" hidden>Zurücksetzen</button>
       </div>
-      <label class="wake-lock" hidden><input type="checkbox" class="wake-lock-input" autocomplete="off" /> Bildschirm an</label>
+      <label class="wake-lock" hidden><input type="checkbox" class="wake-lock-input" autocomplete="off" /> Display beim Kochen anlassen</label>
       <button type="button" class="checks-reset" hidden>Häkchen zurücksetzen</button>
     </div>
     <div class="recipe-body">

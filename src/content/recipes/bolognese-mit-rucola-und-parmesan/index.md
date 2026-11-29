@@ -5,7 +5,7 @@ tags: [Dinner, Comfort Food, Fleisch, Protein Power]
 duration: 60
 servings: 6
 nutrition: { kcal: 930, protein: 52, carbs: 78, fat: 42 }
-health: ["Blutbildung: Eisen und Vitamin B12 aus Rinderhack", "Immunsystem: Zink aus Rinderhack", "Zellschutz: Lycopin aus der Tomatensoße", "Muskeln: viel Eiweiß aus Hackfleisch und Parmesan", "Knochen: Calcium aus Parmesan und Vitamin K aus Rucola", "Augen: Beta-Carotin aus Karotten im Suppengemüse", "Zyklus: Eisen aus Rindfleisch ist gut verfügbar, wichtig bei der Periode"]
+health: ["Periode: Eisen aus Rindfleisch, super verfügbar", "Muskeln: viel Eiweiß aus Hack und Parmesan", "Immunsystem: Zink aus Rinderhack", "Zellschutz: Lycopin aus der Tomatensoße", "Knochen: Calcium aus Parmesan"]
 micros: [{ name: Vitamin B12, amount: 3.3 }, { name: Zink, amount: 7.5 }, { name: Eisen, amount: 6.5 }]
 source: Janita
 added: 2026-11-08

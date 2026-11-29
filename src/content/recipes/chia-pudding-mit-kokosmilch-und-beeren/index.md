@@ -5,7 +5,7 @@ tags: [Healthy, Vegetarisch]
 duration: 10
 servings: 2
 nutrition: { kcal: 360, protein: 7, carbs: 32, fat: 23 }
-health: ["Herz: pflanzliche Omega-3-Fettsäuren aus Chiasamen", "Darm: Ballaststoffe aus Chiasamen", "Knochen: Calcium und Magnesium aus Chiasamen", "Sättigung: Chiasamen quellen auf und halten lange satt", "Blutzucker: Ballaststoffe aus Chia lassen den Zucker langsam ins Blut gehen", "Immunsystem: Vitamin C aus Beeren", "Zellschutz: Anthocyane aus Beeren"]
+health: ["Herz: Omega-3 aus Chiasamen", "Darm: Ballaststoffe-Bombe Chia", "Blutzucker: Chia lässt ihn langsam steigen", "Knochen: Calcium und Magnesium aus Chia", "Immunsystem: Vitamin C aus Beeren"]
 micros: [{ name: Omega-3, amount: 5.3 }, { name: Calcium, amount: 190 }, { name: Magnesium, amount: 115 }]
 added: 2026-10-17
 ---

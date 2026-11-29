@@ -6,7 +6,7 @@ duration: 120
 servings: 8
 servingsLabel: Stück
 nutrition: { kcal: 315, protein: 7, carbs: 37, fat: 15 }
-health: ["Stress & Nerven: Magnesium aus Mandeln", "Zellschutz: Antioxidantien aus Matcha", "Konzentration: Koffein und L-Theanin aus Matcha für ruhige Wachheit", "Blutzucker: ohne Haushaltszucker, Agavendicksaft und etwas Kokosblütenzucker", "Haut: Vitamin E aus Mandeln", "Muskeln: Eiweiß aus Ei, Milch und Mandeln"]
+health: ["Fokus: Matcha macht ruhig wach", "Zellschutz: Catechine aus Matcha", "Nerven: Magnesium aus Mandeln", "Zuckerärmer: Agavendicksaft statt Haushaltszucker", "Glow: Vitamin E aus Mandeln"]
 micros: [{ name: Vitamin E, amount: 3 }, { name: Magnesium, amount: 50 }, { name: Eisen, amount: 1.5 }]
 added: 2026-10-18
 ---

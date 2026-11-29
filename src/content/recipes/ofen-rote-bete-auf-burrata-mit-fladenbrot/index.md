@@ -7,7 +7,7 @@ zyklus: { phase: Periode, grund: "Eisen und Folat aus Roter Bete, Magnesium aus 
 duration: 40
 servings: 2
 nutrition: { kcal: 830, protein: 30, carbs: 75, fat: 46 }
-health: ["Zyklus: Magnesium und Eisen aus Kürbiskernen und Roter Bete", "Blutbildung: Folat aus Roter Bete", "Knochen: Vitamin K aus Petersilie und Calcium aus Burrata", "Blutdruck: Nitrat aus Rote Bete kann den Blutdruck leicht senken", "Training: Rote-Bete-Nitrat kann die Ausdauer in Studien leicht verbessern", "Immunsystem: Zink aus Kürbiskernen und Vitamin C aus Zitrone", "Leber: Betain aus Rote Bete"]
+health: ["Periode: Magnesium und Eisen aus Kürbiskernen", "Blutdruck: Nitrat aus Rote Bete", "Training: Rote Bete kann die Ausdauer pushen", "Blutbildung: Folat aus Rote Bete", "Knochen: Calcium aus Burrata"]
 micros: [{ name: Vitamin K, amount: 250 }, { name: Folat, amount: 220 }, { name: Magnesium, amount: 155 }]
 added: 2026-10-17
 ---

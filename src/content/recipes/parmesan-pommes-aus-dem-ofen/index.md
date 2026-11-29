@@ -6,7 +6,7 @@ keywords: [Party]
 duration: 45
 servings: 2
 nutrition: { kcal: 515, protein: 17, carbs: 63, fat: 21 }
-health: ["Nerven & Muskeln: Kalium aus Kartoffeln", "Knochen: Calcium aus Parmesan", "Leichter: aus dem Ofen statt frittiert, viel weniger Fett", "Immunsystem: Vitamin C aus Kartoffeln", "Muskeln: Eiweiß aus Parmesan", "Sättigung: Kartoffeln haben eine hohe Sättigungswirkung"]
+health: ["Leichter: Ofen statt Fritteuse", "Muskeln: Kalium aus Kartoffeln", "Knochen: Calcium aus Parmesan", "Immunsystem: Vitamin C aus Kartoffeln", "Sättigung: Kartoffeln machen richtig satt"]
 micros: [{ name: Kalium, amount: 1100 }, { name: Calcium, amount: 300 }, { name: Vitamin B6, amount: 0.7 }]
 added: 2026-10-18
 ---

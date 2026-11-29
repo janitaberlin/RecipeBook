@@ -8,7 +8,7 @@ duration: 25
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 365, protein: 4, carbs: 28, fat: 26 }
-health: ["Zyklus: Magnesium und Eisen aus Zartbitterschokolade", "Zellschutz: Vitamin E aus Olivenöl und Mandelmehl", "Herz: einfach ungesättigte Fettsäuren aus Olivenöl", "Blutzucker: Kokosblütenzucker statt Haushaltszucker", "Butterfrei: Olivenöl statt Butter", "Zellschutz: Flavanole aus Zartbitterschokolade und Polyphenole aus Olivenöl", "Darm: Ballaststoffe aus Hafermehl"]
+health: ["PMS: Magnesium und Eisen aus Zartbitterschokolade", "Herz: Olivenöl statt Butter", "Zellschutz: Flavanole aus Schokolade", "Zuckerärmer: Kokosblütenzucker statt Haushaltszucker", "Glow: Vitamin E aus Olivenöl und Mandeln"]
 micros: [{ name: Magnesium, amount: 68 }, { name: Vitamin E, amount: 2.9 }, { name: Eisen, amount: 2.8 }]
 source: Instagram @ashmeredith11
 added: 2026-10-17

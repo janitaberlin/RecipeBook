@@ -6,7 +6,7 @@ keywords: [Party]
 duration: 30
 servings: 8
 nutrition: { kcal: 350, protein: 14, carbs: 32, fat: 17 }
-health: ["Immunsystem: Vitamin C aus Paprika, Petersilie und Zitrone", "Darm: Ballaststoffe aus Quinoa und Kichererbsen", "Muskeln: pflanzliches Eiweiß aus Quinoa und Kichererbsen", "Blutzucker: Quinoa und Kichererbsen lassen den Zucker langsam steigen", "Zellschutz: Polyphenole aus Granatapfel", "Zyklus: Eisen aus Quinoa und Kichererbsen, Vitamin C hilft bei der Aufnahme", "Bauch: Minze wird traditionell gegen Blähungen genutzt", "Knochen: Calcium aus Hirtenkäse"]
+health: ["Muskeln: pflanzliches Eiweiß aus Quinoa und Kichererbsen", "Immunsystem: Vitamin C aus Paprika und Zitrone", "Darm: Ballaststoffe aus Quinoa und Kichererbsen", "Periode: Eisen plus Vitamin C für die Aufnahme", "Zellschutz: Polyphenole aus Granatapfel"]
 micros: [{ name: Vitamin K, amount: 112 }, { name: Vitamin C, amount: 57 }, { name: Folat, amount: 130 }]
 added: 2026-10-17
 ---

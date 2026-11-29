@@ -5,7 +5,7 @@ tags: [Dinner, Comfort Food, Fleisch, Protein Power]
 duration: 60
 servings: 2
 nutrition: { kcal: 920, protein: 46, carbs: 48, fat: 52 }
-health: ["Energie: Vitamin B1 und Niacin aus dem Schweinefleisch", "Stress & Nerven: Vitamin B6 aus Kotelett und Kartoffeln", "Muskeln: Eiweiß aus dem Kotelett und Kalium aus Kartoffeln", "Immunsystem: Zink aus dem Schweinefleisch", "Blutbildung: Eisen und Vitamin B12 aus dem Fleisch", "Sättigung: Kartoffeln haben eine hohe Sättigungswirkung", "Zellschutz: Quercetin aus roten Zwiebeln"]
+health: ["Energie: Vitamin B1 aus Schweinefleisch", "Muskeln: viel Eiweiß aus dem Kotelett", "Immunsystem: Zink aus dem Fleisch", "Nerven: Vitamin B6 aus Kotelett und Kartoffeln", "Sättigung: Kartoffeln machen richtig satt"]
 micros: [{ name: Vitamin B1, amount: 1.6 }, { name: Niacin, amount: 14 }, { name: Vitamin B6, amount: 1.1 }]
 added: 2026-10-17
 ---

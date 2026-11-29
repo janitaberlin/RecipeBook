@@ -7,7 +7,7 @@ zyklus: { phase: Periode, grund: "Eisen aus Linsen mit Vitamin C aus Zitrone wir
 duration: 20
 servings: 2
 nutrition: { kcal: 640, protein: 19, carbs: 36, fat: 45 }
-health: ["Blutbildung: Folat und Eisen aus Linsen, Vitamin C aus Zitrone und Petersilie", "Herz: ungesättigte Fette aus Avocado und Mandeln", "Darm: Ballaststoffe aus Linsen", "Muskeln: pflanzliches Eiweiß aus Linsen und Mandeln", "Zyklus: Eisen aus Linsen ist wichtig bei der Periode, Vitamin C hilft bei der Aufnahme", "Zellschutz: Polyphenole aus Granatapfel", "Blutzucker: Linsen lassen den Zucker sehr langsam steigen", "Haut: Vitamin E aus Mandeln und Avocado"]
+health: ["Periode: Eisen aus Linsen plus Vitamin C für die Aufnahme", "Muskeln: pflanzliches Eiweiß aus Linsen", "Blutzucker: Linsen lassen ihn ganz langsam steigen", "Herz: gute Fette aus Avocado und Mandeln", "Zellschutz: Polyphenole aus Granatapfel"]
 micros: [{ name: Vitamin K, amount: 500 }, { name: Vitamin C, amount: 90 }, { name: Folat, amount: 230 }]
 source: Instagram @julshealthyway
 added: 2026-10-17

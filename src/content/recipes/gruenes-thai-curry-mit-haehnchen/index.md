@@ -6,7 +6,7 @@ keywords: [Thai]
 duration: 30
 servings: 2
 nutrition: { kcal: 770, protein: 40, carbs: 56, fat: 42 }
-health: ["Muskeln: Eiweiß aus Hähnchenbrust", "Energie: Vitamin B6 und Niacin aus Hähnchen", "Verdauung: Ballaststoffe aus Thai-Auberginen", "Immunsystem: Chili, Knoblauch und Zitronengras aus der Currypaste wirken antibakteriell", "Stoffwechsel: Capsaicin aus Chili", "Energie: mittelkettige Fette aus Kokosmilch", "Wohlbefinden: Thai-Basilikum wird traditionell für Bauch und Verdauung genutzt"]
+health: ["Muskeln: Eiweiß aus Hähnchenbrust", "Energie: B6 und Niacin aus Hähnchen", "Immunsystem: Chili, Knoblauch und Zitronengras", "Stoffwechsel: Chili heizt ein", "Darm: Ballaststoffe aus Thai-Auberginen"]
 micros: [{ name: Niacin, amount: 14 }, { name: Vitamin B6, amount: 1 }, { name: Eisen, amount: 5 }]
 source: Kochkurs Thailand
 added: 2026-10-17

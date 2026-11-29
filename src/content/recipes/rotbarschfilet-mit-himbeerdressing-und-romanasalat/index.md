@@ -6,7 +6,7 @@ keywords: [Leicht]
 duration: 20
 servings: 2
 nutrition: { kcal: 450, protein: 33, carbs: 12, fat: 29 }
-health: ["Nerven und Blutbildung: Vitamin B12 aus Rotbarsch", "Schilddrüse: Jod aus Rotbarsch", "Knochen: Vitamin K aus Romanasalat", "Muskeln: mageres Eiweiß aus Rotbarsch", "Immunsystem: Vitamin C aus Himbeeren und Radieschen", "Gehirn: Omega-3-Fettsäuren aus Fisch", "Darm: Ballaststoffe aus Himbeeren", "Schilddrüse: Selen aus Fisch"]
+health: ["Schilddrüse: Jod und Selen aus Rotbarsch", "Muskeln: mageres Eiweiß aus Fisch", "Blutbildung: Vitamin B12 aus Rotbarsch", "Immunsystem: Vitamin C aus Himbeeren", "Knochen: Vitamin K aus Romanasalat"]
 micros: [{ name: Vitamin K, amount: 150 }, { name: Vitamin B12, amount: 5.7 }, { name: Jod, amount: 150 }]
 source: Janita
 added: 2026-10-17

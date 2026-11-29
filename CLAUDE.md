@@ -57,7 +57,7 @@ servings: 4
 servingsLabel: Stück          # optional, Standard „Personen“
 book: mirco                   # nur bei Mircos Rezepten (aus esstobst/RecipeBook); Standard „janita“
 nutrition: { kcal: 650, protein: 40, carbs: 70, fat: 22 }  # Pflicht; pro Portion bzw. Stück, von Claude geschätzt
-health: ["Immunsystem: viel Vitamin C aus Paprika", "Darm: Ballaststoffe aus Kichererbsen"]  # bei Janitas Rezepten immer; ausführlich 5–8 Einträge „Bereich: Grund“ (alle plausiblen Wirkungen der Zutaten, z. B. Blutzucker, Darm, Entzündungen, Zyklus, Hormone; vorsichtig „in Studien“/„traditionell“, keine Heilversprechen; Janitas eigene Erfahrung als erster Eintrag „…: Janitas Erfahrung, …“; Janita 29.11.2026)
+health: ["Immunsystem: viel Vitamin C aus Paprika", "Darm: Ballaststoffe aus Kichererbsen"]  # bei Janitas Rezepten immer; genau 5 Einträge (Top 5), Kasten heißt auf der Seite „HEALTHY, weil:“; kurz, knackig, „sexy“: „Bereich: Grund“ mit wenigen Wörtern, z. B. „Periode: Eisen aus Rindfleisch, super verfügbar“, „Glow: Beta-Carotin aus Kürbis“; wichtigste Wirkungen zuerst (Frauengesundheit: Periode, Hormone, Blutzucker …), keine Heilversprechen; Janitas eigene Erfahrung als erster Eintrag; Janita 29.11.2026
 micros: [{ name: Eisen, amount: 4.5 }, { name: Vitamin C, amount: 60 }, { name: Magnesium, amount: 90 }]  # bei Janitas Rezepten immer; Top 3 pro Portion, Namen/Einheiten in src/lib/micros.ts
 source: TikTok                # optional; URLs vollständig
 added: 2026-10-08

@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Vegetarisch]
 duration: 25
 servings: 2
 nutrition: { kcal: 515, protein: 17, carbs: 80, fat: 13 }
-health: ["Darm: Ballaststoffe aus Vollkornspaghetti", "Herz: Lycopin aus Tomaten", "Knochen: Vitamin K aus Romanasalat", "Blutzucker: Vollkorn lässt den Zucker langsamer steigen", "Immunsystem: Knoblauch, Zwiebel und Vitamin C aus Zitrone", "Leicht: viel Gemüse, wenig Fett", "Sättigung: Ballaststoffe halten lange satt", "Blutbildung: Folat aus Romanasalat"]
+health: ["Darm: Ballaststoffe aus Vollkornspaghetti", "Blutzucker: Vollkorn lässt ihn langsamer steigen", "Zellschutz: Lycopin aus Tomaten", "Knochen: Vitamin K aus Romanasalat", "Leicht: viel Gemüse, wenig Fett"]
 micros: [{ name: Magnesium, amount: 170 }, { name: Vitamin K, amount: 80 }, { name: Eisen, amount: 5 }]
 added: 2026-10-17
 ---

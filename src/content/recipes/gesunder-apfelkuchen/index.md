@@ -6,7 +6,7 @@ duration: 60
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 290, protein: 5, carbs: 38, fat: 13 }
-health: ["Darm: Ballaststoffe aus Hafermehl und Äpfeln", "Stress & Nerven: Magnesium aus Hafer und Nussmus", "Blutzucker: ohne Haushaltszucker, gesüßt mit Agavendicksaft und Banane", "Cholesterin: Beta-Glucan aus Hafer kann den Cholesterinspiegel senken", "Muskeln: Eiweiß aus Kichererbsenmehl und Sojajoghurt", "Zellschutz: Polyphenole aus Äpfeln und Zimt", "Unverträglichkeiten: ohne Weizen und ohne Milch"]
+health: ["Zuckerfrei: gesüßt mit Agavendicksaft und Banane", "Darm: Ballaststoffe aus Hafer und Äpfeln", "Herz: Hafer-Beta-Glucan senkt Cholesterin", "Nerven: Magnesium aus Hafer und Nussmus", "Bauchfreundlich: ohne Weizen und ohne Milch"]
 micros: [{ name: Magnesium, amount: 40 }, { name: Vitamin E, amount: 1.5 }, { name: Vitamin B1, amount: 0.1 }]
 source: Instagram @katharina.nicolardi
 added: 2026-10-17

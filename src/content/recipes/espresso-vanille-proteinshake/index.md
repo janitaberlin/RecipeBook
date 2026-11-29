@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 250, protein: 30, carbs: 21, fat: 5 }
-health: ["Muskeln: Eiweiß aus dem Proteinisolat", "Knochen: Calcium aus angereicherter Hafermilch und Proteinpulver", "Konzentration: Koffein aus Espresso macht wach", "Training: Koffein kann die Leistung beim Sport leicht steigern", "Sättigung: viel Eiweiß bei wenig Kalorien", "Zellschutz: Polyphenole (Chlorogensäure) aus Kaffee"]
+health: ["Muskeln: Protein-Boost", "Fokus: Espresso macht wach", "Training: Koffein kann die Leistung steigern", "Leicht: viel Eiweiß, wenig Kalorien", "Knochen: Calcium aus Hafermilch"]
 micros: [{ name: Vitamin B2, amount: 0.7 }, { name: Calcium, amount: 500 }, { name: Vitamin B12, amount: 1.2 }]
 added: 2026-10-17
 ---

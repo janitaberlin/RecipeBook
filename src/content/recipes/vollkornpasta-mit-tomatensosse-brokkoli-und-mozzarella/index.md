@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Vegetarisch, Protein Power]
 duration: 20
 servings: 2
 nutrition: { kcal: 645, protein: 31, carbs: 73, fat: 21 }
-health: ["Immunsystem: Vitamin C aus Brokkoli", "Energie: komplexe Kohlenhydrate aus Vollkornpasta", "Knochen: Calcium aus Mozzarella und Vitamin K aus Brokkoli", "Darm: viele Ballaststoffe aus Vollkornpasta und Brokkoli", "Blutzucker: Vollkorn lässt den Zucker langsamer steigen", "Hormone: Brokkoli unterstützt den Östrogenabbau in der Leber", "Zellschutz: Lycopin aus gegarten Tomaten", "Muskeln: Eiweiß aus Mozzarella"]
+health: ["Darm: viele Ballaststoffe aus Vollkorn und Brokkoli", "Hormone: Brokkoli hilft der Leber beim Östrogenabbau", "Immunsystem: Vitamin C aus Brokkoli", "Blutzucker: Vollkorn lässt ihn langsamer steigen", "Knochen: Calcium aus Mozzarella, Vitamin K aus Brokkoli"]
 micros: [{ name: Vitamin K, amount: 140 }, { name: Vitamin C, amount: 118 }, { name: Magnesium, amount: 170 }]
 source: Janita
 added: 2026-10-17

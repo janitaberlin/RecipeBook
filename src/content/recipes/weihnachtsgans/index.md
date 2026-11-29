@@ -6,7 +6,7 @@ keywords: [Papa, Weihnachten]
 duration: 240
 servings: 6
 nutrition: { kcal: 780, protein: 55, carbs: 8, fat: 58 }
-health: ["Blutbildung: Eisen aus Gänsefleisch", "Muskeln: viel Eiweiß aus Gänsefleisch", "Immunsystem: Zink aus Gänsefleisch", "Energie: B-Vitamine aus Gänsefleisch", "Verdauung: Beifuß wird traditionell genutzt, um fettes Essen bekömmlicher zu machen", "Immunsystem: Vitamin C aus Orange und Apfel", "Seele: Festessen mit der Familie"]
+health: ["Muskeln: viel Eiweiß aus Gänsefleisch", "Periode: Eisen aus Gänsefleisch", "Immunsystem: Zink aus Gans, Vitamin C aus Orange", "Verdauung: Beifuß macht die Gans bekömmlicher", "Seele: Festessen mit der Familie"]
 micros: [{ name: Eisen, amount: 5 }, { name: Zink, amount: 5 }, { name: Niacin, amount: 10 }]
 source: Oma Elda
 added: 2026-10-18

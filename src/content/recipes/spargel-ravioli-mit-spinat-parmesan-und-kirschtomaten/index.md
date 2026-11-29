@@ -5,7 +5,7 @@ tags: [Dinner, Vegetarisch, Protein Power]
 duration: 20
 servings: 2
 nutrition: { kcal: 980, protein: 35, carbs: 100, fat: 49 }
-health: ["Knochen: Vitamin K aus Spinat und Calcium aus Parmesan", "Augen: Vitamin A aus Spinat und Butter", "Blutbildung: Folat aus Spinat und Spargel", "Muskeln: Eiweiß aus Parmesan", "Zellschutz: Lycopin aus gegarten Tomaten", "Immunsystem: Vitamin C aus Zitrone und Tomaten"]
+health: ["Knochen: Vitamin K aus Spinat, Calcium aus Parmesan", "Blutbildung: Folat aus Spinat und Spargel", "Glow: Vitamin A aus Spinat", "Zellschutz: Lycopin aus Tomaten", "Muskeln: Eiweiß aus Parmesan"]
 micros: [{ name: Vitamin K, amount: 240 }, { name: Vitamin A, amount: 470 }, { name: Calcium, amount: 450 }]
 added: 2026-10-17
 ---

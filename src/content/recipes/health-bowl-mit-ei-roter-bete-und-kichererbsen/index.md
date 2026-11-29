@@ -5,7 +5,7 @@ tags: [Lunch, Healthy, Vegetarisch, Protein Power]
 duration: 25
 servings: 2
 nutrition: { kcal: 750, protein: 38, carbs: 72, fat: 33 }
-health: ["Darm: Ballaststoffe aus Kichererbsen, Brokkoli und Quinoa", "Blutbildung: Folat und Eisen aus Roter Bete, Kichererbsen und Spinat", "Muskeln: Eiweiß aus Ei, Kichererbsen und Quinoa", "Blutdruck: Nitrat aus Rote Bete kann den Blutdruck leicht senken", "Hormone: Brokkoli unterstützt den Östrogenabbau in der Leber", "Zyklus: Eisen aus Kichererbsen, Spinat und Quinoa, Zitrone hilft bei der Aufnahme", "Gehirn: Cholin aus Eiern", "Knochen: Calcium aus Tahin"]
+health: ["Periode: Eisen aus Kichererbsen, Spinat und Quinoa", "Muskeln: Eiweiß aus Ei, Kichererbsen und Quinoa", "Darm: Ballaststoffe satt", "Hormone: Brokkoli hilft der Leber beim Östrogenabbau", "Blutdruck: Nitrat aus Rote Bete"]
 micros: [{ name: Folat, amount: 400 }, { name: Eisen, amount: 6 }, { name: Vitamin C, amount: 120 }]
 source: Daluma
 added: 2026-10-18

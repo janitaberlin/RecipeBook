@@ -6,7 +6,7 @@ duration: 25
 servings: 6
 servingsLabel: Stück
 nutrition: { kcal: 300, protein: 10, carbs: 24, fat: 17 }
-health: ["Darm: Ballaststoffe aus Hafer und Flohsamenschalen", "Nerven & Muskeln: Magnesium aus Haselnüssen und Kakao", "Zellschutz: Vitamin E aus Haselnussmus", "Blutzucker: ohne Haushaltszucker, viel Ballaststoffe", "Muskeln: Eiweiß aus Proteinpulver", "Haut und Gelenke: Kollagen kann in Studien die Hautelastizität leicht verbessern", "Zellschutz: Flavanole aus Zartbitterschokolade", "Sättigung: Flohsamenschalen quellen auf und halten satt"]
+health: ["Zuckerfrei: viel Ballaststoffe statt Zucker", "Muskeln: Eiweiß aus Proteinpulver", "Glow: Kollagen und Vitamin E aus Haselnüssen", "Nerven: Magnesium aus Haselnüssen und Kakao", "Darm: Flohsamen und Hafer"]
 micros: [{ name: Magnesium, amount: 80 }, { name: Vitamin E, amount: 4 }, { name: Eisen, amount: 3 }]
 source: Instagram @annrahel
 added: 2026-10-27

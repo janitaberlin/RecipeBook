@@ -6,7 +6,7 @@ duration: 10
 servings: 2
 servingsLabel: Stück
 nutrition: { kcal: 270, protein: 12, carbs: 34, fat: 7 }
-health: ["Immunsystem: Vitamin C aus Tomaten und Kresse", "Knochen: Vitamin K aus Kresse", "Muskeln: Eiweiß aus gekörntem Frischkäse", "Darm: Sauerteigbrot ist oft besser verträglich", "Zellschutz: Lycopin aus Tomaten und Senföle aus Kresse", "Knochen: Calcium aus Frischkäse", "Blutbildung: Folat aus Kresse"]
+health: ["Muskeln: Eiweiß aus gekörntem Frischkäse", "Immunsystem: Vitamin C aus Tomaten und Kresse", "Zellschutz: Lycopin aus Tomaten", "Knochen: Vitamin K aus Kresse", "Darm: Sauerteig ist oft besser verträglich"]
 micros: [{ name: Vitamin K, amount: 45 }, { name: Vitamin C, amount: 40 }, { name: Folat, amount: 65 }]
 added: 2026-10-17
 ---

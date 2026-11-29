@@ -6,7 +6,7 @@ keywords: [Nach dem Training]
 duration: 35
 servings: 2
 nutrition: { kcal: 930, protein: 48, carbs: 49, fat: 55 }
-health: ["Herz: Omega-3-Fettsäuren aus Lachs", "Augen: Beta-Carotin aus Süßkartoffel", "Immunsystem: viel Vitamin C aus Brokkoli", "Muskeln: viel Eiweiß aus Lachs und Ei", "Stimmung: Omega-3 und Vitamin D aus Lachs", "Hormone: Brokkoli unterstützt den Östrogenabbau in der Leber", "Zyklus: Omega-3 kann Regelschmerzen in Studien lindern", "Knochen: Vitamin D aus Lachs und Vitamin K aus Brokkoli"]
+health: ["Gehirn: Omega-3 aus Lachs", "Hormone: Brokkoli hilft der Leber beim Östrogenabbau", "Muskeln: viel Eiweiß aus Lachs und Ei", "Immunsystem: Vitamin-C-Bombe Brokkoli", "Glow: Beta-Carotin aus Süßkartoffel"]
 micros: [{ name: Omega-3, amount: 2.5 }, { name: Vitamin K, amount: 200 }, { name: Vitamin A, amount: 1550 }]
 added: 2026-10-17
 ---

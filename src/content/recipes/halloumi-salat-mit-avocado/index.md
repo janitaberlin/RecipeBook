@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Vegetarisch]
 duration: 15
 servings: 2
 nutrition: { kcal: 625, protein: 28, carbs: 24, fat: 48 }
-health: ["Knochen: viel Calcium aus Halloumi", "Immunsystem: Vitamin C aus Paprika", "Herz: ungesättigte Fette aus Avocado", "Muskeln: Eiweiß aus Halloumi", "Blutbildung: Folat aus Avocado und Blattsalat", "Flüssigkeit: Gurke und Salat bestehen fast nur aus Wasser", "Haut: Vitamin E aus Avocado und Olivenöl"]
+health: ["Knochen: viel Calcium aus Halloumi", "Muskeln: Eiweiß aus Halloumi", "Herz: gute Fette aus Avocado", "Immunsystem: Vitamin C aus Paprika", "Blutbildung: Folat aus Avocado und Salat"]
 micros: [{ name: Calcium, amount: 790 }, { name: Vitamin C, amount: 110 }, { name: Vitamin K, amount: 80 }]
 added: 2026-10-17
 ---

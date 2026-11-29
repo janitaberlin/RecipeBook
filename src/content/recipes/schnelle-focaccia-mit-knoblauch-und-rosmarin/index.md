@@ -6,7 +6,7 @@ duration: 70
 servings: 4
 servingsLabel: Stück
 nutrition: { kcal: 630, protein: 13, carbs: 92, fat: 22 }
-health: ["Herz: einfach ungesättigte Fette und Vitamin E aus Olivenöl", "Energie: Kohlenhydrate und Niacin aus dem Mehl", "Immunsystem: Knoblauch enthält antibakterielles Allicin", "Zellschutz: Rosmarin und Olivenöl enthalten Polyphenole", "Blutzucker: ohne Haushaltszucker, Hefe bekommt nur etwas Agavendicksaft", "Seele: frisch gebackenes Brot zum Teilen"]
+health: ["Herz: gutes Fett aus Olivenöl", "Immunsystem: Knoblauch wirkt antibakteriell", "Zellschutz: Polyphenole aus Rosmarin", "Glow: Vitamin E aus Olivenöl", "Seele: frisch gebacken zum Teilen"]
 micros: [{ name: Vitamin E, amount: 3 }, { name: Folat, amount: 55 }, { name: Niacin, amount: 1.7 }]
 added: 2026-10-17
 ---

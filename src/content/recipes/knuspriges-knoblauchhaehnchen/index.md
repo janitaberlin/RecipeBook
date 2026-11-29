@@ -6,7 +6,7 @@ keywords: [Leicht]
 duration: 25
 servings: 2
 nutrition: { kcal: 450, protein: 38, carbs: 35, fat: 14 }
-health: ["Knochen: Vitamin K aus Spinat und Rucola", "Energie: Niacin und Vitamin B6 aus Hähnchen", "Darm: Ballaststoffe aus Vollkornbrot und Spargel", "Muskeln: viel mageres Eiweiß aus Hähnchen", "Immunsystem: Knoblauch enthält antibakterielles Allicin", "Blutbildung: Folat aus Spargel und Spinat", "Leber: Bitterstoffe aus Rucola", "Stoffwechsel: Capsaicin aus Chili"]
+health: ["Muskeln: mageres Eiweiß aus Hähnchen", "Immunsystem: Knoblauch wirkt antibakteriell", "Knochen: Vitamin K aus Spinat und Rucola", "Energie: Niacin und B6 aus Hähnchen", "Darm: Ballaststoffe aus Vollkornbrot und Spargel"]
 micros: [{ name: Vitamin K, amount: 220 }, { name: Niacin, amount: 15 }, { name: Vitamin B6, amount: 0.8 }]
 source: Ilona
 added: 2026-10-17

@@ -7,7 +7,7 @@ zyklus: { phase: Periode, grund: "Wärmt, Kurkuma und Ingwer wirken entzündungs
 duration: 435
 servings: 6
 nutrition: { kcal: 440, protein: 55, carbs: 36, fat: 8 }
-health: ["Energie: Niacin und Vitamin B6 aus Hähnchen", "Augen: Beta-Carotin aus Kürbis", "Darm: Ballaststoffe aus Bohnen und Quinoa", "Entzündungen: Curcumin aus Kurkuma und Gingerole aus Ingwer wirken in Studien entzündungshemmend", "Immunsystem: Hühnersuppe tut bei Erkältung gut, Grünkohl liefert viel Vitamin C", "Muskeln: viel Eiweiß aus Hähnchen, Bohnen und Quinoa", "Darm: Misopaste ist fermentiert, Bohnen füttern gute Darmbakterien", "Zyklus: Eisen aus Bohnen, Quinoa und Grünkohl, Vitamin C hilft bei der Aufnahme", "Gelenke: Knochenbrühe liefert Kollagen-Bausteine"]
+health: ["Entzündungen: Kurkuma und Ingwer wirken dagegen", "Immunsystem: die Suppe für Erkältungstage", "Muskeln: Eiweiß aus Hähnchen, Bohnen und Quinoa", "Darm: Miso fermentiert, Bohnen voller Ballaststoffe", "Periode: Eisen aus Bohnen, Quinoa und Grünkohl"]
 micros: [{ name: Niacin, amount: 20 }, { name: Vitamin A, amount: 600 }, { name: Vitamin B6, amount: 1 }]
 source: TikTok
 added: 2026-10-17

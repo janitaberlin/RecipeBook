@@ -6,7 +6,7 @@ keywords: [Nach dem Training, Leicht, Grillen]
 duration: 30
 servings: 2
 nutrition: { kcal: 580, protein: 46, carbs: 47, fat: 25 }
-health: ["Muskeln: viel Eiweiß aus Hähnchen", "Herz: ungesättigte Fette aus Avocado", "Nerven: Magnesium aus Quinoa", "Blutzucker: Quinoa lässt den Zucker langsam steigen und liefert alle essenziellen Aminosäuren", "Zellschutz: Lycopin aus Tomaten und Tomatenmark", "Immunsystem: Vitamin C aus Limette und Tomaten", "Blutbildung: Eisen aus Quinoa, Vitamin C hilft bei der Aufnahme", "Darm: Ballaststoffe aus Quinoa und Gemüse"]
+health: ["Muskeln: viel Eiweiß aus Hähnchen und Quinoa", "Blutzucker: Quinoa lässt ihn langsam steigen", "Nerven: Magnesium aus Quinoa", "Herz: gute Fette aus Avocado", "Immunsystem: Vitamin C aus Limette und Tomaten"]
 micros: [{ name: Niacin, amount: 16 }, { name: Magnesium, amount: 175 }, { name: Vitamin B6, amount: 1.2 }]
 added: 2026-10-17
 ---

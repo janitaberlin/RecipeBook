@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 270, protein: 30, carbs: 35, fat: 2 }
-health: ["Muskeln: Eiweiß aus dem Proteinpulver", "Flüssigkeit: Kalium und Elektrolyte aus Kokoswasser", "Immunsystem: Vitamin C aus Mango und Ananas", "Blutbildung: Folat und Eisen aus Spinat", "Knochen: Vitamin K aus Spinat", "Verdauung: Bromelain aus Ananas", "Haut: Beta-Carotin aus Mango und Vitamin C für die Kollagenbildung", "Sättigung: viel Eiweiß bei wenig Fett"]
+health: ["Muskeln: Protein-Boost", "Blutbildung: Folat und Eisen aus Spinat", "Glow: Beta-Carotin aus Mango", "Immunsystem: Vitamin C aus Mango und Ananas", "Flüssigkeit: Elektrolyte aus Kokoswasser"]
 micros: [{ name: Vitamin K, amount: 145 }, { name: Vitamin C, amount: 80 }, { name: Kalium, amount: 1050 }]
 source: Casa Corpo
 added: 2026-10-18
