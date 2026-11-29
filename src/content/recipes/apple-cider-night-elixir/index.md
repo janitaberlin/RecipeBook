@@ -6,7 +6,7 @@ duration: 10
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 25, protein: 0, carbs: 7, fat: 0 }
-health: ["Blutzucker: Apfelessig kann den Blutzuckeranstieg nach dem Essen in Studien leicht dämpfen", "Abendritual: ein warmes Getränk ohne Koffein hilft, zur Ruhe zu kommen", "Verdauung: Zimt und Nelken werden traditionell als wärmende Gewürze für die Verdauung genutzt"]
+health: ["Flacher Bauch: Janitas Erfahrung, macht ihren Bauch abends schön flach", "Blutzucker: Apfelessig kann den Blutzuckeranstieg nach dem Essen in Studien leicht dämpfen", "Abendritual: ein warmes Getränk ohne Koffein hilft, zur Ruhe zu kommen", "Verdauung: Zimt und Nelken werden traditionell als wärmende Gewürze für die Verdauung genutzt"]
 micros: [{ name: Calcium, amount: 15 }, { name: Kalium, amount: 20 }, { name: Eisen, amount: 0.2 }]
 source: Janita
 added: 2026-11-28
