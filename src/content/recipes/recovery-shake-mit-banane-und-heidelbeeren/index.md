@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 365, protein: 36, carbs: 52, fat: 4 }
-health: ["Muskeln: schnell verfügbares Eiweiß aus Proteinisolat und Milch für die Regeneration", "Muskelkater: Heidelbeeren und Ingwer wirken entzündungshemmend", "Energie: Kohlenhydrate aus der Banane füllen die Speicher wieder auf"]
+health: ["Muskeln: schnell verfügbares Eiweiß aus Proteinisolat und Milch für die Regeneration", "Muskelkater: Heidelbeeren und Ingwer wirken entzündungshemmend", "Energie: Kohlenhydrate aus der Banane füllen die Speicher wieder auf", "Übelkeit: Ingwer lindert Übelkeit, gut untersucht", "Knochen: Calcium aus Milch", "Gehirn: Anthocyane aus Heidelbeeren", "Zyklus: Ingwer linderte in kleinen Studien Regelschmerzen"]
 micros: [{ name: Kalium, amount: 750 }, { name: Calcium, amount: 350 }, { name: Vitamin B6, amount: 0.5 }]
 added: 2026-10-17
 ---

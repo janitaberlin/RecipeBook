@@ -6,7 +6,7 @@ keywords: [Leicht]
 duration: 20
 servings: 4
 nutrition: { kcal: 480, protein: 33, carbs: 48, fat: 15 }
-health: ["Muskeln: viel Eiweiß aus Thunfisch und gekörntem Frischkäse", "Blutbildung: Folat und Eisen aus Spinat", "Nerven: Vitamin B12 aus Thunfisch"]
+health: ["Muskeln: viel Eiweiß aus Thunfisch und gekörntem Frischkäse", "Blutbildung: Folat und Eisen aus Spinat", "Nerven: Vitamin B12 aus Thunfisch", "Darm: Vollkornnudeln und Apfel liefern viele Ballaststoffe", "Gehirn: Omega-3 aus Thunfisch", "Blutzucker: Vollkorn lässt den Zucker langsamer steigen", "Leber: Bitterstoffe aus Rucola", "Immunsystem: Vitamin C aus Apfel und Zitrone"]
 micros: [{ name: Vitamin B12, amount: 2.5 }, { name: Vitamin K, amount: 140 }, { name: Selen, amount: 60 }]
 source: Pamela Reif
 added: 2026-10-18

@@ -5,7 +5,7 @@ tags: [Dinner, Fleisch, Protein Power]
 duration: 30
 servings: 4
 nutrition: { kcal: 700, protein: 55, carbs: 46, fat: 33 }
-health: ["Knochen: Vitamin K aus Spinat", "Immunsystem: Vitamin C aus Erdbeeren, Tomaten und Zitrone", "Energie: Niacin aus Hähnchen"]
+health: ["Knochen: Vitamin K aus Spinat", "Immunsystem: Vitamin C aus Erdbeeren, Tomaten und Zitrone", "Energie: Niacin aus Hähnchen", "Muskeln: viel Eiweiß aus Hähnchen", "Blutbildung: Folat aus Spinat", "Zellschutz: Lycopin aus gegarten Tomaten", "Knochen: Calcium aus Parmesan und Sahne", "Immunsystem: Knoblauch und Kräuter wirken antibakteriell"]
 micros: [{ name: Vitamin K, amount: 480 }, { name: Niacin, amount: 20 }, { name: Vitamin C, amount: 100 }]
 source: Jamies 30-Minuten-Menüs, S. 104
 added: 2026-10-17

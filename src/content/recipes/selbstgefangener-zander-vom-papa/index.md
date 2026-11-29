@@ -6,7 +6,7 @@ keywords: [Papa]
 duration: 35
 servings: 2
 nutrition: { kcal: 800, protein: 46, carbs: 51, fat: 47 }
-health: ["Muskeln: viel Eiweiß aus Zander", "Nerven & Blutbildung: Vitamin B12 aus Zander", "Herz: gute Fette aus Olivenöl"]
+health: ["Muskeln: viel Eiweiß aus Zander", "Nerven & Blutbildung: Vitamin B12 aus Zander", "Herz: gute Fette aus Olivenöl", "Leicht: Zander ist sehr mager", "Schilddrüse: Selen aus Fisch", "Immunsystem: Vitamin C aus Kartoffeln, Petersilie und Zitrone", "Sättigung: Kartoffeln haben eine hohe Sättigungswirkung", "Seele: von Papa selbst gefangen"]
 micros: [{ name: Vitamin B12, amount: 4 }, { name: Kalium, amount: 1400 }, { name: Vitamin C, amount: 45 }]
 source: Papa
 added: 2026-10-18

@@ -6,7 +6,7 @@ keywords: [Grillen]
 duration: 30
 servings: 8
 nutrition: { kcal: 465, protein: 18, carbs: 52, fat: 20 }
-health: ["Knochen: viel Calcium aus Parmesan und Hirtenkäse", "Herz: ungesättigte Fette aus Olivenöl und Pinienkernen", "Blutgerinnung: Vitamin K aus Rucola und Basilikum"]
+health: ["Knochen: viel Calcium aus Parmesan und Hirtenkäse", "Herz: ungesättigte Fette aus Olivenöl und Pinienkernen", "Blutgerinnung: Vitamin K aus Rucola und Basilikum", "Muskeln: Eiweiß aus Hirtenkäse und Parmesan", "Zellschutz: getrocknete Tomaten liefern sehr viel Lycopin", "Leber: Bitterstoffe aus Rucola", "Blutbildung: Eisen aus Pinienkernen und getrockneten Tomaten"]
 micros: [{ name: Calcium, amount: 250 }, { name: Vitamin K, amount: 40 }, { name: Eisen, amount: 2.5 }]
 source: Janita
 added: 2026-10-17

@@ -5,7 +5,7 @@ tags: [Lunch, Dinner, Comfort Food, Vegetarisch]
 duration: 20
 servings: 2
 nutrition: { kcal: 685, protein: 26, carbs: 105, fat: 11 }
-health: ["Herz: Lycopin und Kalium aus Tomaten", "Immunsystem: Vitamin C aus Tomaten", "Muskeln: Eiweiß aus gekörntem Frischkäse"]
+health: ["Herz: Lycopin und Kalium aus Tomaten", "Immunsystem: Vitamin C aus Tomaten", "Muskeln: Eiweiß aus gekörntem Frischkäse", "Zellschutz: Lycopin aus gegarten Tomaten ist besonders gut verfügbar", "Knochen: Calcium aus gekörntem Frischkäse", "Immunsystem: Knoblauch enthält antibakterielles Allicin", "Sättigung: Kartoffel-Gnocchi und Eiweiß halten lange satt"]
 micros: [{ name: Vitamin C, amount: 41 }, { name: Kalium, amount: 1450 }, { name: Folat, amount: 60 }]
 source: Janita
 added: 2026-10-17

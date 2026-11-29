@@ -5,7 +5,7 @@ tags: [Dinner, Healthy, Protein Power, Fisch]
 duration: 50
 servings: 2
 nutrition: { kcal: 840, protein: 54, carbs: 53, fat: 46 }
-health: ["Knochen: Vitamin K aus Spinat", "Immunsystem: Selen aus der Dorade und Vitamin C aus Zitrone", "Augen: Beta-Carotin aus Spinat"]
+health: ["Knochen: Vitamin K aus Spinat", "Immunsystem: Selen aus der Dorade und Vitamin C aus Zitrone", "Augen: Beta-Carotin aus Spinat", "Muskeln: mageres Eiweiß aus der Dorade", "Gehirn: Omega-3-Fettsäuren aus Fisch", "Schilddrüse: Jod und Selen aus Meeresfisch", "Blutbildung: Folat aus Spinat", "Energie: Kalium aus Kartoffeln"]
 micros: [{ name: Vitamin K, amount: 600 }, { name: Vitamin A, amount: 700 }, { name: Selen, amount: 60 }]
 added: 2026-10-17
 ---

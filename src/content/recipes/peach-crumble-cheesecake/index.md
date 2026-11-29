@@ -6,7 +6,7 @@ duration: 400
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 475, protein: 10, carbs: 32, fat: 34 }
-health: ["Augen: Vitamin A aus Frischkäse und Eiern", "Nerven & Muskeln: Magnesium aus Haferflocken und Mandeln", "Haut & Haare: Vitamin B2 aus Frischkäse und Eiern"]
+health: ["Augen: Vitamin A aus Frischkäse und Eiern", "Nerven & Muskeln: Magnesium aus Haferflocken und Mandeln", "Haut & Haare: Vitamin B2 aus Frischkäse und Eiern", "Blutzucker: ohne Haushaltszucker, gesüßt mit Agavendicksaft", "Butterfrei: Boden und Streusel aus Haferflocken, Mandeln und Kokosöl", "Haut: Beta-Carotin und Vitamin C aus Pfirsichen", "Muskeln: Eiweiß aus Eiern und Frischkäse", "Darm: Beta-Glucan aus Haferflocken"]
 micros: [{ name: Vitamin A, amount: 300 }, { name: Vitamin B2, amount: 0.2 }, { name: Vitamin B12, amount: 0.4 }]
 source: Instagram @juliemarieeats
 added: 2026-10-17

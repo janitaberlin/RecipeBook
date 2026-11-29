@@ -6,7 +6,7 @@ duration: 65
 servings: 12
 servingsLabel: Scheiben
 nutrition: { kcal: 205, protein: 4, carbs: 31, fat: 7 }
-health: ["Nerven und Muskeln: Magnesium aus Haferflocken, Vollkornmehl und Cashews", "Darm: Ballaststoffe aus Vollkornmehl und Haferflocken", "Stimmung: Vitamin B6 und Kalium aus Bananen"]
+health: ["Nerven und Muskeln: Magnesium aus Haferflocken, Vollkornmehl und Cashews", "Darm: Ballaststoffe aus Vollkornmehl und Haferflocken", "Stimmung: Vitamin B6 und Kalium aus Bananen", "Blutzucker: ohne Haushaltszucker, Süße vor allem aus reifen Bananen", "Sättigung: Beta-Glucan aus Haferflocken", "Herz: ungesättigte Fette aus Cashews", "Energie: B-Vitamine aus Vollkornmehl und Hafer"]
 micros: [{ name: Magnesium, amount: 43 }, { name: Kalium, amount: 140 }, { name: Eisen, amount: 1.2 }]
 source: Instagram
 added: 2026-10-17

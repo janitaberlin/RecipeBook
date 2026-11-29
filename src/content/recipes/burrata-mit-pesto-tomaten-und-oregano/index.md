@@ -5,7 +5,7 @@ tags: [Lunch, Vegetarisch, Hosting]
 duration: 10
 servings: 2
 nutrition: { kcal: 530, protein: 18, carbs: 8, fat: 46 }
-health: ["Knochen: Calcium aus Burrata", "Zellschutz: Lycopin und Vitamin C aus Tomaten"]
+health: ["Knochen: Calcium aus Burrata", "Zellschutz: Lycopin und Vitamin C aus Tomaten", "Herz: ungesättigte Fette aus Olivenöl, Oliven und Pesto", "Muskeln: Eiweiß aus Burrata", "Immunsystem: Oregano und Basilikum enthalten antibakterielle ätherische Öle", "Haut: Vitamin E aus Olivenöl und Pinienkernen im Pesto"]
 micros: [{ name: Calcium, amount: 350 }, { name: Vitamin C, amount: 25 }, { name: Vitamin E, amount: 3 }]
 source: Verona
 added: 2026-10-18

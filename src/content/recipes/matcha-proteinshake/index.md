@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 230, protein: 30, carbs: 17, fat: 6 }
-health: ["Muskeln: Eiweiß aus dem Proteinpulver", "Konzentration: Koffein und L-Theanin aus Matcha für ruhige Wachheit", "Knochen: Vitamin K aus Spinat und Calcium aus angereichertem Mandeldrink"]
+health: ["Muskeln: Eiweiß aus dem Proteinpulver", "Konzentration: Koffein und L-Theanin aus Matcha für ruhige Wachheit", "Knochen: Vitamin K aus Spinat und Calcium aus angereichertem Mandeldrink", "Zellschutz: Catechine aus Matcha", "Blutbildung: Folat aus Spinat", "Haut: Beta-Carotin aus Mango", "Energie: Kohlenhydrate und Vitamin B6 aus Banane", "Sättigung: viel Eiweiß hält lange satt"]
 micros: [{ name: Vitamin K, amount: 160 }, { name: Calcium, amount: 480 }, { name: Vitamin C, amount: 45 }]
 source: Casa Corpo
 added: 2026-10-18

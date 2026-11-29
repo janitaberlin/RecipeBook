@@ -5,7 +5,7 @@ tags: [Dinner, Vegetarisch, Comfort Food, Protein Power]
 duration: 55
 servings: 4
 nutrition: { kcal: 825, protein: 31, carbs: 55, fat: 52 }
-health: ["Knochen: viel Calcium aus Hirtenkäse", "Herz & Muskeln: Kalium aus Kartoffeln"]
+health: ["Knochen: viel Calcium aus Hirtenkäse", "Herz & Muskeln: Kalium aus Kartoffeln", "Muskeln: Eiweiß aus Hirtenkäse", "Immunsystem: Vitamin C aus Kartoffeln", "Sättigung: Kartoffeln haben eine hohe Sättigungswirkung", "Zellschutz: Rosmarin und Olivenöl enthalten Polyphenole", "Darm: abgekühlte Kartoffeln bilden resistente Stärke"]
 micros: [{ name: Calcium, amount: 600 }, { name: Kalium, amount: 1200 }, { name: Vitamin C, amount: 35 }]
 added: 2026-10-18
 ---

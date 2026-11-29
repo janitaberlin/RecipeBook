@@ -7,7 +7,7 @@ duration: 5
 servings: 1
 servingsLabel: Glas
 nutrition: { kcal: 285, protein: 30, carbs: 27, fat: 7 }
-health: ["Muskeln: Eiweiß aus dem Proteinpulver", "Energie: Kohlenhydrate aus der Banane füllen die Speicher wieder auf", "Nerven: Magnesium aus Kakao und Banane"]
+health: ["Muskeln: Eiweiß aus dem Proteinpulver", "Energie: Kohlenhydrate aus der Banane füllen die Speicher wieder auf", "Nerven: Magnesium aus Kakao und Banane", "Konzentration: Koffein aus Espresso macht wach", "Stimmung: Kakao-Flavanole werden mit besserer Stimmung in Verbindung gebracht", "Sättigung: viel Eiweiß hält lange satt", "Zellschutz: Polyphenole aus Kakao und Kaffee", "Knochen: Calcium aus angereichertem Mandeldrink"]
 micros: [{ name: Kalium, amount: 600 }, { name: Magnesium, amount: 100 }, { name: Calcium, amount: 480 }]
 source: Casa Corpo
 added: 2026-10-18

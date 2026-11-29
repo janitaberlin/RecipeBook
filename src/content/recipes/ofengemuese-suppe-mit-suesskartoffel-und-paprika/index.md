@@ -6,7 +6,7 @@ keywords: [Detox]
 duration: 45
 servings: 4
 nutrition: { kcal: 315, protein: 5, carbs: 46, fat: 10 }
-health: ["Augen: Beta-Carotin aus Süßkartoffel, Möhren und Paprika", "Immunsystem: viel Vitamin C aus Spitzpaprika und Zitrone"]
+health: ["Augen: Beta-Carotin aus Süßkartoffel, Möhren und Paprika", "Immunsystem: viel Vitamin C aus Spitzpaprika und Zitrone", "Haut: Beta-Carotin wird zu Vitamin A für Haut und Schleimhäute", "Immunsystem: Knoblauch enthält antibakterielles Allicin", "Darm: Ballaststoffe aus Süßkartoffel und Möhren", "Leicht: viel Gemüse bei wenig Kalorien", "Blutzucker: Süßkartoffeln lassen den Zucker langsam steigen"]
 micros: [{ name: Vitamin A, amount: 1500 }, { name: Vitamin C, amount: 120 }, { name: Vitamin B6, amount: 0.6 }]
 source: Instagram @diana_delo
 added: 2026-10-17

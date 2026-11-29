@@ -6,7 +6,7 @@ duration: 50
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 145, protein: 7, carbs: 19, fat: 4 }
-health: ["Leicht: Skyr statt Butter und Agavendicksaft statt Zucker, dadurch wenig Fett und Kalorien", "Muskeln: Eiweiß aus Skyr und Eiern", "Nerven: Vitamin B2 und B12 aus Skyr und Eiern"]
+health: ["Leicht: Skyr statt Butter und Agavendicksaft statt Zucker, dadurch wenig Fett und Kalorien", "Muskeln: Eiweiß aus Skyr und Eiern", "Nerven: Vitamin B2 und B12 aus Skyr und Eiern", "Blutzucker: ohne Haushaltszucker", "Immunsystem: Vitamin C aus Zitronen", "Knochen: Calcium aus Skyr", "Sättigung: Eiweiß macht den Kuchen sättigender als klassische Rezepte"]
 micros: [{ name: Vitamin B2, amount: 0.11 }, { name: Vitamin B12, amount: 0.23 }, { name: Calcium, amount: 38 }]
 added: 2026-10-17
 ---

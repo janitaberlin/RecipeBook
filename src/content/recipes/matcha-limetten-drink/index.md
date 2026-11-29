@@ -6,7 +6,7 @@ duration: 5
 servings: 2
 servingsLabel: Gläser
 nutrition: { kcal: 60, protein: 1, carbs: 14, fat: 0 }
-health: ["Konzentration: Koffein und L-Theanin aus Matcha für ruhige Wachheit", "Zellschutz: Catechine aus Matcha wirken antioxidativ"]
+health: ["Konzentration: Koffein und L-Theanin aus Matcha für ruhige Wachheit", "Zellschutz: Catechine aus Matcha wirken antioxidativ", "Stoffwechsel: Grüntee-Catechine können den Fettstoffwechsel in Studien leicht anregen", "Immunsystem: Vitamin C aus Limette", "Stress: L-Theanin kann beruhigen, ohne müde zu machen", "Flüssigkeit: erfrischend und kalorienarm"]
 micros: [{ name: Vitamin K, amount: 30 }, { name: Vitamin A, amount: 50 }, { name: Vitamin C, amount: 5 }]
 added: 2026-10-18
 ---

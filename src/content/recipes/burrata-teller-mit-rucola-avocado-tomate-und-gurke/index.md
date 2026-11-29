@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Vegetarisch]
 duration: 10
 servings: 2
 nutrition: { kcal: 570, protein: 18, carbs: 12, fat: 49 }
-health: ["Knochen: Calcium aus Burrata und Rucola", "Herz: ungesättigte Fettsäuren aus Avocado und Olivenöl", "Blutgerinnung: Vitamin K aus Rucola"]
+health: ["Knochen: Calcium aus Burrata und Rucola", "Herz: ungesättigte Fettsäuren aus Avocado und Olivenöl", "Blutgerinnung: Vitamin K aus Rucola", "Immunsystem: Vitamin C aus Tomaten und Zitrone", "Flüssigkeit: Gurke besteht fast nur aus Wasser", "Blutbildung: Folat aus Avocado und Rucola", "Leber: Bitterstoffe aus Rucola regen die Verdauung an"]
 micros: [{ name: Vitamin K, amount: 90 }, { name: Calcium, amount: 300 }, { name: Vitamin E, amount: 3.5 }]
 source: Janita
 added: 2026-10-18

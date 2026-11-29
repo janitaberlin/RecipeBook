@@ -5,7 +5,7 @@ tags: [Healthy, Lunch, Vegetarisch]
 duration: 25
 servings: 3
 nutrition: { kcal: 320, protein: 14, carbs: 20, fat: 19 }
-health: ["Haut und Energie: Vitamin B2 aus Eiern", "Immunsystem: Vitamin C aus Zucchini", "Muskeln: Eiweiß aus Eiern"]
+health: ["Haut und Energie: Vitamin B2 aus Eiern", "Immunsystem: Vitamin C aus Zucchini", "Muskeln: Eiweiß aus Eiern", "Leicht: viel Gemüse bei wenig Kalorien", "Gehirn: Cholin aus Eiern", "Flüssigkeit: Zucchini bestehen größtenteils aus Wasser", "Herz: ungesättigte Fette aus Olivenöl", "Darm: Ballaststoffe aus Zucchini und Haferflocken"]
 micros: [{ name: Vitamin B2, amount: 0.5 }, { name: Folat, amount: 90 }, { name: Vitamin C, amount: 33 }]
 added: 2026-10-17
 ---

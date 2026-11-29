@@ -7,7 +7,7 @@ zyklus: { phase: Periode, grund: "Eisen und Magnesium aus Kürbiskernen gleichen
 duration: 45
 servings: 2
 nutrition: { kcal: 840, protein: 30, carbs: 79, fat: 46 }
-health: ["Zyklus: Magnesium und Eisen aus Kürbiskernen", "Augen: Beta-Carotin aus Süßkartoffel und Karotten", "Darm: Ballaststoffe aus Gemüse und Bohnen"]
+health: ["Zyklus: Magnesium und Eisen aus Kürbiskernen", "Augen: Beta-Carotin aus Süßkartoffel und Karotten", "Darm: Ballaststoffe aus Gemüse und Bohnen", "Entzündungen: Kurkuma im Curry enthält Curcumin, das in Studien entzündungshemmend wirkt", "Blutdruck: Nitrat aus Rote Bete kann den Blutdruck leicht senken", "Immunsystem: Vitamin C aus Brokkoli und Zink aus Kürbiskernen", "Knochen: Calcium aus Burrata"]
 micros: [{ name: Vitamin A, amount: 1500 }, { name: Vitamin C, amount: 75 }, { name: Magnesium, amount: 140 }]
 added: 2026-10-17
 ---

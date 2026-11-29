@@ -5,7 +5,7 @@ tags: [Dinner, Fleisch, Protein Power]
 duration: 45
 servings: 2
 nutrition: { kcal: 895, protein: 49, carbs: 52, fat: 52 }
-health: ["Muskeln: viel Eiweiß aus dem Kotelett", "Nerven & Energie: Vitamin B1 aus Schweinefleisch", "Blutbildung: Folat aus grünem Spargel"]
+health: ["Muskeln: viel Eiweiß aus dem Kotelett", "Nerven & Energie: Vitamin B1 aus Schweinefleisch", "Blutbildung: Folat aus grünem Spargel", "Immunsystem: Zink aus Schweinefleisch und Vitamin C aus Kartoffeln und Zitrone", "Darm: Inulin aus Spargel füttert gute Darmbakterien", "Sättigung: Kartoffeln haben eine hohe Sättigungswirkung", "Energie: Kalium aus Kartoffeln", "Blutbildung: Vitamin B12 und Eisen aus Fleisch"]
 micros: [{ name: Vitamin B1, amount: 1.6 }, { name: Folat, amount: 150 }, { name: Kalium, amount: 1500 }]
 added: 2026-10-18
 ---

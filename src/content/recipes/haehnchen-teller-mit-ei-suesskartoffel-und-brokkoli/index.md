@@ -6,7 +6,7 @@ keywords: [Nach dem Training]
 duration: 40
 servings: 2
 nutrition: { kcal: 760, protein: 52, carbs: 49, fat: 35 }
-health: ["Immunsystem: viel Vitamin C aus Brokkoli", "Augen: Beta-Carotin aus Süßkartoffel", "Knochen: Vitamin K aus Brokkoli"]
+health: ["Immunsystem: viel Vitamin C aus Brokkoli", "Augen: Beta-Carotin aus Süßkartoffel", "Knochen: Vitamin K aus Brokkoli", "Muskeln: viel Eiweiß aus Hähnchen und Ei", "Herz: ungesättigte Fette aus Avocado und Olivenöl", "Hormone: Brokkoli unterstützt den Östrogenabbau in der Leber", "Gehirn: Cholin aus Eiern", "Sättigung: Eiweiß und Ballaststoffe halten lange satt"]
 micros: [{ name: Vitamin K, amount: 200 }, { name: Vitamin A, amount: 1400 }, { name: Vitamin C, amount: 180 }]
 added: 2026-10-17
 ---

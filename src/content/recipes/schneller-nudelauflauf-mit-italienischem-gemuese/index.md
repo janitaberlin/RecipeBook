@@ -5,7 +5,7 @@ tags: [Dinner, Comfort Food, Vegetarisch, Protein Power]
 duration: 35
 servings: 4
 nutrition: { kcal: 820, protein: 34, carbs: 100, fat: 29 }
-health: ["Knochen: viel Calcium aus Parmesan und Käse", "Muskeln: Eiweiß aus Käse und Vollei-Nudeln", "Augen: Vitamin A aus dem Gemüse"]
+health: ["Knochen: viel Calcium aus Parmesan und Käse", "Muskeln: Eiweiß aus Käse und Vollei-Nudeln", "Augen: Vitamin A aus dem Gemüse", "Darm: Ballaststoffe aus dem Gemüse", "Immunsystem: Vitamin C aus Paprika und Zucchini", "Sättigung: Nudeln, Käse und Gemüse halten lange satt", "Seele: schnelles Comfort Food"]
 micros: [{ name: Calcium, amount: 500 }, { name: Vitamin A, amount: 350 }, { name: Vitamin B12, amount: 1.5 }]
 source: Janita
 added: 2026-10-17

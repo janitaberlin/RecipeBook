@@ -6,7 +6,7 @@ keywords: [Papa]
 duration: 10
 servings: 2
 nutrition: { kcal: 345, protein: 21, carbs: 32, fat: 13 }
-health: ["Darm: Ballaststoffe aus Leinsamen, Kleie, Körnern und Haferflocken", "Sättigung: viel Eiweiß aus Quark und Joghurt", "Knochen: Calcium aus Quark und Joghurt"]
+health: ["Darm: Ballaststoffe aus Leinsamen, Kleie, Körnern und Haferflocken", "Sättigung: viel Eiweiß aus Quark und Joghurt", "Knochen: Calcium aus Quark und Joghurt", "Blutzucker: wenig schnelle Kohlenhydrate, viel Eiweiß und Ballaststoffe (Logi-Prinzip)", "Herz und Hormone: Leinsamen liefern Omega-3 (ALA) und Lignane", "Cholesterin: Beta-Glucan aus Hafer und Kleie", "Darm: Joghurtkulturen und viele Ballaststoffe", "Immunsystem: Vitamin C aus frischem Obst und Zitrone"]
 micros: [{ name: Calcium, amount: 260 }, { name: Magnesium, amount: 60 }, { name: Vitamin B12, amount: 1 }]
 source: Rehaklinik Höhenblick Baden-Baden
 added: 2026-10-18

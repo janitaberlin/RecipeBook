@@ -5,7 +5,7 @@ tags: [Dinner, Comfort Food, Fleisch, Protein Power]
 duration: 30
 servings: 4
 nutrition: { kcal: 845, protein: 32, carbs: 98, fat: 35 }
-health: ["Energie: Vitamin B1 aus der Salsiccia und Niacin aus Pasta und Wurst", "Herz: Kalium aus Tomaten"]
+health: ["Energie: Vitamin B1 aus der Salsiccia und Niacin aus Pasta und Wurst", "Herz: Kalium aus Tomaten", "Zellschutz: Lycopin aus gegarten Tomaten", "Bauch: Fenchelsamen werden traditionell gegen Blähungen genutzt", "Muskeln: Eiweiß aus der Salsiccia", "Immunsystem: Zink aus Schweinefleisch", "Atemwege: Thymian wird traditionell bei Husten genutzt"]
 micros: [{ name: Vitamin B1, amount: 0.8 }, { name: Niacin, amount: 9 }, { name: Selen, amount: 35 }]
 added: 2026-10-17
 ---

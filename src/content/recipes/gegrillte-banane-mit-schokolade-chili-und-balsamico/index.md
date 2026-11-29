@@ -8,7 +8,7 @@ duration: 15
 servings: 2
 servingsLabel: Stück
 nutrition: { kcal: 230, protein: 3, carbs: 39, fat: 7 }
-health: ["Stress & Nerven: Vitamin B6 aus Banane", "Muskeln: Kalium aus Banane"]
+health: ["Stress & Nerven: Vitamin B6 aus Banane", "Muskeln: Kalium aus Banane", "Energie: schnell verfügbare Kohlenhydrate aus Banane", "Stoffwechsel: Capsaicin aus Chili kann den Energieverbrauch kurz leicht erhöhen", "Darm: Ballaststoffe und resistente Stärke aus Banane", "Seele: ein Dessert zum Genießen, gegrillt statt frittiert"]
 micros: [{ name: Vitamin B6, amount: 0.4 }, { name: Magnesium, amount: 32 }, { name: Vitamin C, amount: 10 }]
 added: 2026-10-17
 ---

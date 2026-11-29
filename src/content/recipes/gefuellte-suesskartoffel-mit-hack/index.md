@@ -5,7 +5,7 @@ tags: [Dinner, Healthy, Fleisch, Protein Power]
 duration: 60
 servings: 2
 nutrition: { kcal: 770, protein: 39, carbs: 64, fat: 37 }
-health: ["Augen: Beta-Carotin aus Süßkartoffel", "Blutbildung: Vitamin B12 und Eisen aus Rinderhack", "Immunsystem: Zink aus Rinderhack"]
+health: ["Augen: Beta-Carotin aus Süßkartoffel", "Blutbildung: Vitamin B12 und Eisen aus Rinderhack", "Immunsystem: Zink aus Rinderhack", "Muskeln: viel Eiweiß aus Rinderhack", "Herz: ungesättigte Fette und Kalium aus Avocado", "Darm: Ballaststoffe aus Süßkartoffel und Mais", "Zyklus: gut verfügbares Eisen aus Rindfleisch, wichtig bei der Periode", "Immunsystem: Vitamin C aus Süßkartoffel"]
 micros: [{ name: Vitamin A, amount: 2100 }, { name: Vitamin B12, amount: 3.5 }, { name: Zink, amount: 6.5 }]
 added: 2026-10-17
 ---

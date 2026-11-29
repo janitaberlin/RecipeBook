@@ -6,7 +6,7 @@ keywords: [Leicht]
 duration: 15
 servings: 2
 nutrition: { kcal: 420, protein: 34, carbs: 33, fat: 15 }
-health: ["Blutbildung: Folat aus Spargel und Kichererbsen", "Schilddrüse und Immunsystem: Selen aus Thunfisch", "Muskeln: Eiweiß aus Thunfisch und Kichererbsen"]
+health: ["Blutbildung: Folat aus Spargel und Kichererbsen", "Schilddrüse und Immunsystem: Selen aus Thunfisch", "Muskeln: Eiweiß aus Thunfisch und Kichererbsen", "Gehirn: Omega-3-Fettsäuren aus Thunfisch", "Darm: Inulin aus Spargel und Ballaststoffe aus Kichererbsen", "Sättigung: Eiweiß und Ballaststoffe halten lange satt", "Leicht: viel Eiweiß bei wenig Fett", "Blutzucker: Kichererbsen lassen den Zucker langsam steigen"]
 micros: [{ name: Vitamin K, amount: 117 }, { name: Selen, amount: 60 }, { name: Folat, amount: 200 }]
 source: Janita
 added: 2026-10-17

@@ -5,7 +5,7 @@ tags: [Dinner, Protein Power, Fisch, Hosting]
 duration: 30
 servings: 6
 nutrition: { kcal: 925, protein: 54, carbs: 57, fat: 53 }
-health: ["Energie: Jod aus Kabeljau für die Schilddrüse", "Immunsystem: Selen aus Kabeljau", "Knochen: Vitamin K aus Brokkoli, Kresse und Petersilie"]
+health: ["Energie: Jod aus Kabeljau für die Schilddrüse", "Immunsystem: Selen aus Kabeljau", "Knochen: Vitamin K aus Brokkoli, Kresse und Petersilie", "Muskeln: viel mageres Eiweiß aus Kabeljau", "Pflanzliches Eiweiß: Erbsen liefern Eiweiß und Ballaststoffe", "Gehirn: Omega-3-Fettsäuren aus Sardellen", "Immunsystem: Vitamin C aus Brokkoli, Kresse und Zitrone", "Bauch: Fenchelsamen und Minze werden traditionell gegen Blähungen genutzt"]
 micros: [{ name: Vitamin K, amount: 200 }, { name: Jod, amount: 300 }, { name: Selen, amount: 60 }]
 source: Jamies 30-Minuten-Menüs, S. 142
 added: 2026-10-17

@@ -6,7 +6,7 @@ keywords: [Leicht]
 duration: 20
 servings: 4
 nutrition: { kcal: 480, protein: 45, carbs: 18, fat: 22 }
-health: ["Schilddrüse und Immunsystem: Selen aus Thunfisch, Jod aus Wakame", "Energie: Niacin und Vitamin B6 aus Thunfisch", "Muskeln: viel Eiweiß aus Thunfisch und Edamame"]
+health: ["Schilddrüse und Immunsystem: Selen aus Thunfisch, Jod aus Wakame", "Energie: Niacin und Vitamin B6 aus Thunfisch", "Muskeln: viel Eiweiß aus Thunfisch und Edamame", "Gehirn: Omega-3-Fettsäuren aus Thunfisch", "Hormone: Soja-Isoflavone aus Edamame", "Immunsystem: Vitamin C aus Maracuja und Limette", "Knochen: Calcium aus schwarzem Sesam und Wakame", "Darm: Ballaststoffe aus Edamame und Maracuja"]
 micros: [{ name: Selen, amount: 135 }, { name: Niacin, amount: 27 }, { name: Vitamin B6, amount: 1.4 }]
 source: Janita
 added: 2026-10-17

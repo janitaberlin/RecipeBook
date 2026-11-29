@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Fleisch, Protein Power]
 duration: 60
 servings: 2
 nutrition: { kcal: 815, protein: 48, carbs: 49, fat: 39 }
-health: ["Immunsystem: sehr viel Vitamin C aus Paprika und Brokkoli", "Energie: Niacin und Vitamin B6 aus Hähnchen", "Knochen: Vitamin K aus Brokkoli"]
+health: ["Immunsystem: sehr viel Vitamin C aus Paprika und Brokkoli", "Energie: Niacin und Vitamin B6 aus Hähnchen", "Knochen: Vitamin K aus Brokkoli", "Muskeln: viel Eiweiß aus Hähnchen", "Immunsystem: Zink aus Hähnchenkeulen", "Darm: Ballaststoffe aus Gemüse", "Knochen: Vitamin D aus Champignons, wenn sie Sonne gesehen haben", "Hormone: Brokkoli unterstützt den Östrogenabbau in der Leber"]
 micros: [{ name: Vitamin C, amount: 420 }, { name: Vitamin K, amount: 200 }, { name: Niacin, amount: 15.5 }]
 source: Janita
 added: 2026-10-17

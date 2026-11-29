@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Fleisch, Protein Power]
 duration: 35
 servings: 2
 nutrition: { kcal: 645, protein: 34, carbs: 58, fat: 31 }
-health: ["Augen: Beta-Carotin aus Süßkartoffeln", "Blutbildung: Folat aus grünem Spargel", "Muskeln: Eiweiß aus Schinken und gekörntem Frischkäse"]
+health: ["Augen: Beta-Carotin aus Süßkartoffeln", "Blutbildung: Folat aus grünem Spargel", "Muskeln: Eiweiß aus Schinken und gekörntem Frischkäse", "Darm: Spargel enthält Inulin, das gute Darmbakterien füttert", "Entwässerung: Spargel wirkt traditionell leicht harntreibend", "Knochen: Calcium aus Frischkäse und Vitamin K aus Spargel", "Immunsystem: Vitamin C aus Süßkartoffel und Zitrone", "Sättigung: Süßkartoffeln liefern Ballaststoffe und lassen den Blutzucker langsam steigen"]
 micros: [{ name: Vitamin A, amount: 1750 }, { name: Vitamin K, amount: 105 }, { name: Vitamin B1, amount: 0.8 }]
 source: Janita
 added: 2026-10-17

@@ -6,7 +6,7 @@ keywords: [Thai]
 duration: 30
 servings: 2
 nutrition: { kcal: 640, protein: 27, carbs: 78, fat: 24 }
-health: ["Muskeln: Eiweiß aus Tofu und Eiern", "Knochen: Calcium aus Tofu", "Immunsystem: Vitamin C aus Sojasprossen und Limette"]
+health: ["Muskeln: Eiweiß aus Tofu und Eiern", "Knochen: Calcium aus Tofu", "Immunsystem: Vitamin C aus Sojasprossen und Limette", "Hormone: Soja-Isoflavone werden mit Vorteilen für Herz und Knochen bei Frauen in Verbindung gebracht", "Herz: ungesättigte Fette aus Erdnüssen", "Immunsystem: Knoblauch und Schnittknoblauch wirken antibakteriell", "Gehirn: Cholin aus Eiern", "Verdauung: Tamarinde wird traditionell für die Verdauung genutzt"]
 micros: [{ name: Calcium, amount: 300 }, { name: Eisen, amount: 4.5 }, { name: Vitamin K, amount: 40 }]
 source: Kochkurs Thailand
 added: 2026-10-17

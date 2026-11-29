@@ -5,7 +5,7 @@ tags: [Lunch, Dinner, Comfort Food, Vegetarisch]
 duration: 50
 servings: 4
 nutrition: { kcal: 620, protein: 18, carbs: 40, fat: 41 }
-health: ["Augen und Haut: Beta-Carotin aus Kürbis", "Knochen: Vitamin K aus Spinat und Lauch", "Blutbildung: Folat aus Spinat und Lauch"]
+health: ["Augen und Haut: Beta-Carotin aus Kürbis", "Knochen: Vitamin K aus Spinat und Lauch", "Blutbildung: Folat aus Spinat und Lauch", "Muskeln: Eiweiß aus Eiern und gekörntem Frischkäse", "Zyklus: Magnesium, Zink und Eisen aus Kürbiskernen", "Herz: ungesättigte Fette und Vitamin E aus Kürbiskernöl", "Darm: Lauch enthält Inulin für gute Darmbakterien", "Gehirn: Cholin aus Eiern"]
 micros: [{ name: Vitamin K, amount: 144 }, { name: Vitamin A, amount: 550 }, { name: Folat, amount: 80 }]
 source: Janita
 added: 2026-10-17

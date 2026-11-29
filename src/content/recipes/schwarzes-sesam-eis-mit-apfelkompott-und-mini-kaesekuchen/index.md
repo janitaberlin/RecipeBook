@@ -5,7 +5,7 @@ tags: [Dessert, Vegetarisch, Hosting]
 duration: 40
 servings: 4
 nutrition: { kcal: 280, protein: 13, carbs: 38, fat: 8 }
-health: ["Knochen: Calcium aus schwarzem Sesam und Quark", "Muskeln: Eiweiß aus Quark", "Darm: Ballaststoffe aus Äpfeln und Haferflocken"]
+health: ["Knochen: Calcium aus schwarzem Sesam und Quark", "Muskeln: Eiweiß aus Quark", "Darm: Ballaststoffe aus Äpfeln und Haferflocken", "Blutzucker: ohne Haushaltszucker, Süße aus Bananen und Agavendicksaft", "Zyklus: Eisen und Magnesium aus schwarzem Sesam", "Zellschutz: Polyphenole aus Äpfeln und Zimt", "Cholesterin: Beta-Glucan aus Haferflocken", "Haut: Vitamin E aus Mandeln"]
 micros: [{ name: Calcium, amount: 150 }, { name: Kalium, amount: 450 }, { name: Magnesium, amount: 60 }]
 added: 2026-10-24
 ---

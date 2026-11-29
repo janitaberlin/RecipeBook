@@ -6,7 +6,7 @@ duration: 50
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 190, protein: 6, carbs: 20, fat: 10 }
-health: ["Herz: ungesättigte Fettsäuren aus Avocado und Pistazien", "Zellschutz: Antioxidantien (Catechine) aus Matcha", "Blutbildung: Folat aus Avocado und Eiern"]
+health: ["Herz: ungesättigte Fettsäuren aus Avocado und Pistazien", "Zellschutz: Antioxidantien (Catechine) aus Matcha", "Blutbildung: Folat aus Avocado und Eiern", "Konzentration: Koffein und L-Theanin aus Matcha für ruhige Wachheit", "Muskeln: Eiweiß aus Eiern und Skyr", "Blutzucker: ohne Haushaltszucker, gesüßt mit Agavendicksaft", "Haut: Vitamin E aus Avocado und Pistazien"]
 micros: [{ name: Folat, amount: 22 }, { name: Vitamin B2, amount: 0.08 }, { name: Eisen, amount: 0.9 }]
 source: Wo die Liebe den Tisch deckt
 added: 2026-10-17

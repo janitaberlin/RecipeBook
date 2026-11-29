@@ -6,7 +6,7 @@ duration: 75
 servings: 12
 servingsLabel: dicke Scheiben
 nutrition: { kcal: 235, protein: 9, carbs: 26, fat: 10 }
-health: ["Stimmung und Nerven: Kalium und Vitamin B6 aus Bananen, Magnesium aus Schokolade", "Muskeln: Eiweiß aus Skyr, Eiern und Mandeln", "Zellschutz: Antioxidantien aus Heidelbeeren und Zartbitterschokolade"]
+health: ["Stimmung und Nerven: Kalium und Vitamin B6 aus Bananen, Magnesium aus Schokolade", "Muskeln: Eiweiß aus Skyr, Eiern und Mandeln", "Zellschutz: Antioxidantien aus Heidelbeeren und Zartbitterschokolade", "Blutzucker: ohne Haushaltszucker, Süße aus reifen Bananen", "Gehirn: Anthocyane aus Heidelbeeren und Omega-3 (ALA) aus Walnüssen", "Cholesterin: Beta-Glucan aus Haferflocken", "Blutzucker: Zimt kann den Anstieg in Studien leicht dämpfen"]
 micros: [{ name: Magnesium, amount: 70 }, { name: Vitamin E, amount: 2.5 }, { name: Kalium, amount: 260 }]
 source: Janita
 added: 2026-10-17

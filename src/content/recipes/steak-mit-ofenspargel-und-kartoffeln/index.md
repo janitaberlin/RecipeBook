@@ -7,7 +7,7 @@ zyklus: { phase: Periode, grund: "Rindfleisch liefert gut verfügbares Eisen und
 duration: 40
 servings: 2
 nutrition: { kcal: 780, protein: 58, carbs: 48, fat: 37 }
-health: ["Immunsystem: Zink aus Rindfleisch", "Blutbildung: Eisen und Vitamin B12 aus Rindfleisch", "Knochen: Vitamin K aus grünem Spargel"]
+health: ["Immunsystem: Zink aus Rindfleisch", "Blutbildung: Eisen und Vitamin B12 aus Rindfleisch", "Knochen: Vitamin K aus grünem Spargel", "Muskeln: viel Eiweiß aus Steak", "Zyklus: gut verfügbares Eisen aus Rindfleisch, wichtig bei der Periode", "Darm: Inulin aus Spargel füttert gute Darmbakterien", "Immunsystem: Vitamin C aus Kartoffeln und Knoblauch", "Sättigung: Kartoffeln haben eine hohe Sättigungswirkung"]
 micros: [{ name: Vitamin K, amount: 100 }, { name: Zink, amount: 9 }, { name: Niacin, amount: 13 }]
 added: 2026-10-17
 ---

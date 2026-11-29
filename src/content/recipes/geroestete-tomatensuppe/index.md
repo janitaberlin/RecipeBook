@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Vegetarisch, Suppen]
 duration: 40
 servings: 4
 nutrition: { kcal: 230, protein: 4, carbs: 22, fat: 14 }
-health: ["Immunsystem: Vitamin C aus Tomaten und Chili", "Herz: Lycopin und Kalium aus Tomaten"]
+health: ["Immunsystem: Vitamin C aus Tomaten und Chili", "Herz: Lycopin und Kalium aus Tomaten", "Zellschutz: Lycopin aus gegarten Tomaten ist besonders gut verfügbar, mit Olivenöl noch besser", "Immunsystem: Knoblauch enthält antibakterielles Allicin", "Leicht: viel Gemüse bei wenig Kalorien", "Stoffwechsel: Capsaicin aus Chili", "Atemwege: Thymian wird traditionell bei Husten genutzt"]
 micros: [{ name: Vitamin K, amount: 55 }, { name: Vitamin C, amount: 60 }, { name: Vitamin E, amount: 4 }]
 source: Ilona
 added: 2026-10-17

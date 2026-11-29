@@ -6,7 +6,7 @@ keywords: [Shake]
 duration: 5
 servings: 2
 nutrition: { kcal: 385, protein: 18, carbs: 56, fat: 10 }
-health: ["Zellschutz: Antioxidantien aus Heidelbeeren", "Darm: Joghurtkulturen und Ballaststoffe aus Granola", "Knochen: Calcium aus Joghurt und Hafermilch"]
+health: ["Zellschutz: Antioxidantien aus Heidelbeeren", "Darm: Joghurtkulturen und Ballaststoffe aus Granola", "Knochen: Calcium aus Joghurt und Hafermilch", "Muskeln: Eiweiß aus griechischem Joghurt", "Gehirn: Anthocyane aus Heidelbeeren werden mit besserem Gedächtnis in Verbindung gebracht", "Energie: Kohlenhydrate und Kalium aus Banane", "Sättigung: Haferflocken aus Granola und Eiweiß"]
 micros: [{ name: Calcium, amount: 280 }, { name: Vitamin B12, amount: 1.1 }, { name: Magnesium, amount: 60 }]
 source: nutribullet
 added: 2026-10-18

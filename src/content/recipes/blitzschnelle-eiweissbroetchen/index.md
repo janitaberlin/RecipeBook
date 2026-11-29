@@ -6,7 +6,7 @@ duration: 30
 servings: 6
 servingsLabel: Stück
 nutrition: { kcal: 185, protein: 10, carbs: 32, fat: 1 }
-health: ["Muskeln: Eiweiß aus Magerquark und Ei", "Sättigung: lange satt durch Eiweiß"]
+health: ["Muskeln: Eiweiß aus Magerquark und Ei", "Sättigung: lange satt durch Eiweiß", "Knochen: Calcium aus Magerquark", "Blutzucker: viel Eiweiß dämpft den Anstieg", "Energie: Vitamin B12 aus Quark und Ei", "Leicht: viel Eiweiß bei wenig Fett"]
 micros: [{ name: Calcium, amount: 60 }, { name: Vitamin B12, amount: 0.5 }, { name: Selen, amount: 10 }]
 source: Instagram
 added: 2026-10-18

@@ -6,7 +6,7 @@ keywords: [Nach dem Training]
 duration: 20
 servings: 2
 nutrition: { kcal: 965, protein: 42, carbs: 52, fat: 64 }
-health: ["Knochen: Calcium aus Halloumi und Tahini", "Muskeln: Magnesium aus Bulgur und Tahini", "Herz: ungesättigte Fette aus Avocado"]
+health: ["Knochen: Calcium aus Halloumi und Tahini", "Muskeln: Magnesium aus Bulgur und Tahini", "Herz: ungesättigte Fette aus Avocado", "Muskeln: viel Eiweiß aus Halloumi und Joghurt", "Darm: Joghurtkulturen und Ballaststoffe aus Bulgur", "Sättigung: Vollkorn-Bulgur lässt den Blutzucker langsam steigen", "Immunsystem: Knoblauch und Vitamin C aus Zitrone", "Blutbildung: Eisen aus Tahini"]
 micros: [{ name: Calcium, amount: 1000 }, { name: Magnesium, amount: 190 }, { name: Zink, amount: 5 }]
 source: Instagram @grigory_arsentev
 added: 2026-10-17

@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Vegetarisch]
 duration: 35
 servings: 4
 nutrition: { kcal: 365, protein: 13, carbs: 18, fat: 27 }
-health: ["Immunsystem: Vitamin C aus Paprika, Zuckerschoten und Limette", "Augen: Beta-Carotin aus Kürbis", "Blutbildung: Eisen aus Tofu und Kokosmilch"]
+health: ["Immunsystem: Vitamin C aus Paprika, Zuckerschoten und Limette", "Augen: Beta-Carotin aus Kürbis", "Blutbildung: Eisen aus Tofu und Kokosmilch", "Muskeln: pflanzliches Eiweiß aus Tofu", "Hormone: Soja-Isoflavone werden mit Vorteilen für Herz und Knochen bei Frauen in Verbindung gebracht", "Darm: viele Ballaststoffe aus Gemüse", "Stoffwechsel: Chili aus der Currypaste", "Leicht: viel Gemüse, wenig Kalorien"]
 micros: [{ name: Vitamin C, amount: 75 }, { name: Vitamin A, amount: 400 }, { name: Vitamin B6, amount: 0.5 }]
 added: 2026-10-17
 ---

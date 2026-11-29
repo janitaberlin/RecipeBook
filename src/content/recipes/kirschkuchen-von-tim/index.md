@@ -6,7 +6,7 @@ duration: 60
 servings: 12
 servingsLabel: Stück
 nutrition: { kcal: 270, protein: 7, carbs: 18, fat: 19 }
-health: ["Zellschutz: Vitamin E aus Mandeln", "Nerven & Muskeln: Magnesium aus Mandeln", "Antioxidantien: Anthocyane aus Sauerkirschen"]
+health: ["Zellschutz: Vitamin E aus Mandeln", "Nerven & Muskeln: Magnesium aus Mandeln", "Antioxidantien: Anthocyane aus Sauerkirschen", "Schlaf: Sauerkirschen enthalten natürliches Melatonin", "Muskeln: Sauerkirschen können Muskelkater in Studien lindern", "Blutzucker: Kokosblütenzucker statt Haushaltszucker", "Muskeln: Eiweiß aus Eiern und Mandeln", "Herz: ungesättigte Fette aus Mandeln"]
 micros: [{ name: Vitamin E, amount: 4 }, { name: Magnesium, amount: 50 }, { name: Calcium, amount: 40 }]
 source: Tim
 added: 2026-10-31

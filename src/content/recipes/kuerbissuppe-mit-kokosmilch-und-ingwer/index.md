@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Vegetarisch, Suppen]
 duration: 45
 servings: 4
 nutrition: { kcal: 440, protein: 8, carbs: 40, fat: 24 }
-health: ["Haut: viel Beta-Carotin aus Kürbis und Möhren", "Verdauung: Ingwer und Ballaststoffe aus Kürbis und Möhren", "Herz: Kalium aus Kürbis und Möhren"]
+health: ["Haut: viel Beta-Carotin aus Kürbis und Möhren", "Verdauung: Ingwer und Ballaststoffe aus Kürbis und Möhren", "Herz: Kalium aus Kürbis und Möhren", "Entzündungen: Gingerole aus Ingwer wirken in Studien entzündungshemmend", "Übelkeit: Ingwer lindert Übelkeit, gut untersucht", "Zyklus: Ingwer linderte in kleinen Studien Regelschmerzen; Magnesium und Zink aus Kürbiskernen", "Immunsystem: Beta-Carotin wird zu Vitamin A für die Schleimhäute", "Leicht: viel Gemüse, wärmt von innen"]
 micros: [{ name: Vitamin A, amount: 1500 }, { name: Kalium, amount: 1300 }, { name: Eisen, amount: 3 }]
 source: Janita
 added: 2026-11-08

@@ -7,7 +7,7 @@ zyklus: { phase: Periode, grund: "Eisen aus Roter Bete und Kichererbsen füllt V
 duration: 15
 servings: 2
 nutrition: { kcal: 475, protein: 22, carbs: 40, fat: 22 }
-health: ["Blutbildung: Folat und Eisen aus Roter Bete und Kichererbsen", "Darm: Ballaststoffe aus Kichererbsen", "Muskeln: Eiweiß aus gekörntem Frischkäse"]
+health: ["Blutbildung: Folat und Eisen aus Roter Bete und Kichererbsen", "Darm: Ballaststoffe aus Kichererbsen", "Muskeln: Eiweiß aus gekörntem Frischkäse", "Blutdruck: Nitrat aus Rote Bete", "Blutzucker: Kichererbsen lassen den Zucker langsam steigen", "Zyklus: Eisen aus Kichererbsen, Zitrone hilft bei der Aufnahme", "Knochen: Calcium aus Frischkäse", "Immunsystem: Vitamin C aus Zitrone und Petersilie"]
 micros: [{ name: Vitamin K, amount: 250 }, { name: Folat, amount: 280 }, { name: Vitamin C, amount: 40 }]
 added: 2026-10-17
 ---

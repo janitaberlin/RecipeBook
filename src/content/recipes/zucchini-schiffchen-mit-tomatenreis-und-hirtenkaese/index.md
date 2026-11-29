@@ -5,7 +5,7 @@ tags: [Healthy, Dinner, Vegetarisch]
 duration: 30
 servings: 2
 nutrition: { kcal: 470, protein: 19, carbs: 45, fat: 23 }
-health: ["Immunsystem: Vitamin C aus Zucchini", "Knochen: Calcium aus Hirtenkäse", "Nerven: Vitamin B6 aus Zucchini"]
+health: ["Immunsystem: Vitamin C aus Zucchini", "Knochen: Calcium aus Hirtenkäse", "Nerven: Vitamin B6 aus Zucchini", "Leicht: viel Gemüse bei wenig Kalorien", "Zellschutz: Lycopin aus Tomatenmark", "Muskeln: Eiweiß aus Hirtenkäse", "Darm: abgekühlter Reis bildet resistente Stärke", "Herz: ungesättigte Fette aus Olivenöl"]
 micros: [{ name: Vitamin C, amount: 50 }, { name: Vitamin B6, amount: 0.5 }, { name: Calcium, amount: 300 }]
 source: Janita
 added: 2026-10-17

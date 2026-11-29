@@ -6,7 +6,7 @@ duration: 105
 servings: 12
 servingsLabel: Scheiben
 nutrition: { kcal: 220, protein: 6, carbs: 31, fat: 8 }
-health: ["Herz und Gehirn: pflanzliche Omega-3-Fettsäuren aus Walnüssen", "Nerven: Magnesium und Vitamin B1 aus Dinkel und Walnüssen", "Sättigung: Ballaststoffe aus Dinkelmehl"]
+health: ["Herz und Gehirn: pflanzliche Omega-3-Fettsäuren aus Walnüssen", "Nerven: Magnesium und Vitamin B1 aus Dinkel und Walnüssen", "Sättigung: Ballaststoffe aus Dinkelmehl", "Zellschutz: getrocknete Tomaten liefern sehr viel Lycopin", "Gehirn: Walnüsse werden mit besserer Gedächtnisleistung in Verbindung gebracht", "Herz: ungesättigte Fette aus Olivenöl", "Darm: Polyphenole aus Walnüssen füttern gute Darmbakterien"]
 micros: [{ name: Magnesium, amount: 68 }, { name: Vitamin B1, amount: 0.2 }, { name: Zink, amount: 1.5 }]
 source: Janita
 added: 2026-10-17

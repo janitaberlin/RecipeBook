@@ -7,7 +7,7 @@ duration: 10
 servings: 5
 servingsLabel: Gläser
 nutrition: { kcal: 275, protein: 7, carbs: 43, fat: 6 }
-health: ["Immunsystem: viel Vitamin C aus Orangen und Maracuja", "Herz: Kalium aus Bananen und Maracuja", "Zellschutz: Antioxidantien aus Blaubeeren"]
+health: ["Immunsystem: viel Vitamin C aus Orangen und Maracuja", "Herz: Kalium aus Bananen und Maracuja", "Zellschutz: Antioxidantien aus Blaubeeren", "Darm: Joghurtkulturen und Ballaststoffe aus Maracuja und Beeren", "Knochen: Calcium aus Joghurt", "Gehirn: Anthocyane aus Blaubeeren werden mit besserem Gedächtnis in Verbindung gebracht", "Energie: Vitamin B6 aus Bananen"]
 micros: [{ name: Vitamin C, amount: 70 }, { name: Kalium, amount: 760 }, { name: Folat, amount: 40 }]
 added: 2026-10-18
 ---

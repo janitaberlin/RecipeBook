@@ -6,7 +6,7 @@ keywords: [Papa]
 duration: 105
 servings: 4
 nutrition: { kcal: 575, protein: 42, carbs: 5, fat: 42 }
-health: ["Muskeln: viel Eiweiß aus Rindfleisch", "Blutbildung: Eisen und Vitamin B12 aus Rindfleisch", "Immunsystem: Zink aus Rindfleisch"]
+health: ["Muskeln: viel Eiweiß aus Rindfleisch", "Blutbildung: Eisen und Vitamin B12 aus Rindfleisch", "Immunsystem: Zink aus Rindfleisch", "Zyklus: gut verfügbares Eisen aus Rindfleisch, wichtig bei der Periode", "Darm: Gewürzgurken bringen etwas Säure, Zwiebeln liefern Inulin", "Sättigung: viel Eiweiß hält lange satt", "Seele: Sonntagsessen wie früher"]
 micros: [{ name: Vitamin B12, amount: 4.5 }, { name: Zink, amount: 8 }, { name: Eisen, amount: 4.5 }]
 source: Oma Elda
 added: 2026-10-18

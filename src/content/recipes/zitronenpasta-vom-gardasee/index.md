@@ -5,7 +5,7 @@ tags: [Lunch, Dinner, Comfort Food, Vegetarisch]
 duration: 20
 servings: 4
 nutrition: { kcal: 700, protein: 23, carbs: 82, fat: 30 }
-health: ["Knochen: Vitamin K aus Rucola und Spargel, Calcium aus Parmesan", "Blutbildung: Folat aus grünem Spargel und Rucola", "Energie: Magnesium aus Cashewkernen"]
+health: ["Knochen: Vitamin K aus Rucola und Spargel, Calcium aus Parmesan", "Blutbildung: Folat aus grünem Spargel und Rucola", "Energie: Magnesium aus Cashewkernen", "Immunsystem: Vitamin C aus Zitronen", "Leber: Bitterstoffe aus Rucola", "Darm: Inulin aus Spargel", "Herz: ungesättigte Fette aus Cashews und Olivenöl", "Muskeln: Eiweiß aus Parmesan"]
 micros: [{ name: Vitamin K, amount: 80 }, { name: Folat, amount: 110 }, { name: Calcium, amount: 250 }]
 source: Janita
 added: 2026-10-17
