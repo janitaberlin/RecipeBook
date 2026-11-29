@@ -14,7 +14,7 @@ added: 2026-11-28
 
 ## Zutaten
 - {{300 ml}} heißes Wasser
-- {{10 g}} junger Ingwer (ca. 2 cm), ungeschält in dünnen Scheiben
+- {{10 g}} junger Ingwer (ca. 2 cm), geschält, in dünnen Scheiben
 - {{3}} ganze Nelken
 - {{1/2 TL}} Ceylon-Zimt
 - {{1–2 TL}} naturtrüber Apfelessig
@@ -22,9 +22,9 @@ added: 2026-11-28
 
 ## Zubereitung
 1. **Aufgießen:** Ingwer, Nelken und Zimt in eine Tasse geben und mit heißem Wasser übergießen.
-2. **Servieren:** Apfelessig und Honig einrühren und heiß trinken.
+2. **Servieren:** Apfelessig und Honig einrühren und heiß trinken. Die Ingwerscheiben zum Schluss mitessen.
 
 ## Tipps
-- Junger Ingwer (frischer Ingwer, oft mit rosa Spitzen) ist milder und saftiger als normaler Ingwer und muss nicht geschält werden. Mit normalem Ingwer etwas weniger nehmen.
+- Junger Ingwer (frischer Ingwer, oft mit rosa Spitzen) ist milder und saftiger als normaler Ingwer, die Scheiben sind am Ende richtig lecker zum Mitessen. Mit normalem Ingwer etwas weniger nehmen.
 - Ceylon-Zimt nehmen, nicht Cassia-Zimt: Ceylon enthält viel weniger Cumarin.
 - Ingwermenge und Nährwerte geschätzt.
