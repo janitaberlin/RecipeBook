@@ -14,7 +14,7 @@ added: 2026-11-28
 
 ## Zutaten
 - {{300 ml}} warmes Wasser
-- {{10 g}} frischer Ingwer (ca. 2 cm), in dünnen Scheiben
+- {{10 g}} junger Ingwer (ca. 2 cm), ungeschält in dünnen Scheiben
 - {{3}} ganze Nelken
 - {{1/2 TL}} Ceylon-Zimt
 - {{1–2 TL}} naturtrüber Apfelessig
@@ -24,7 +24,7 @@ added: 2026-11-28
 - Strohhalm (schont den Zahnschmelz)
 
 ## Zubereitung
-1. **Gewürze ziehen lassen:** Wasser erhitzen, Ingwerscheiben, Nelken und Zimt in eine Tasse geben, mit dem Wasser übergießen und ca. 5 Min. ziehen lassen.
+1. **Gewürze ziehen lassen:** Wasser erhitzen. Ingwer, Nelken und Zimt in eine Tasse geben, mit dem Wasser übergießen und ca. 5 Min. ziehen lassen.
 2. **Abschmecken:** Leicht abkühlen lassen, bis es angenehm warm ist, dann Apfelessig und Honig einrühren. *(Nicht kochend heiß trinken!)*
 3. **Servieren:** Ingwer und Nelken herausnehmen oder in der Tasse lassen, kurz umrühren und abends mit einem Strohhalm langsam trinken.
 
@@ -34,3 +34,4 @@ added: 2026-11-28
 - Ceylon-Zimt nehmen, nicht Cassia-Zimt: Ceylon enthält viel weniger Cumarin.
 - Bei empfindlichem Magen oder Sodbrennen lieber weglassen.
 - Ingwermenge und Nährwerte geschätzt.
+- Junger Ingwer (frischer Ingwer, oft mit rosa Spitzen) ist milder und saftiger als normaler Ingwer und muss nicht geschält werden. Mit normalem Ingwer etwas weniger nehmen.
