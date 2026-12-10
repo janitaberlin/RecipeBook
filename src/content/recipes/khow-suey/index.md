@@ -22,7 +22,7 @@ added: 2026-12-10
 - {{400 ml}} Kokosmilch
 - {{300 ml}} Hühnerbrühe
 - {{1 EL}} Sojasoße
-- {{1 EL}} Austernsoße
+- {{1 EL}} Austernsoße (optional)
 - {{1}} Limette, in Spalten
 - {{2}} Frühlingszwiebeln, in Ringen
 - {{2 EL}} Röstzwiebeln
@@ -36,7 +36,7 @@ added: 2026-12-10
 1. **Nudeln kochen:** Nudeln nach Packungsangabe in Salzwasser garen, abgießen und in Schalen verteilen.
 2. **Würzbasis anrösten:** {{1 EL}} Kokosöl im großen Topf erhitzen. Zwiebel, Knoblauch, Galgant und Zitronengras ca. 3 Min. bei mittlerer Hitze anschwitzen. Currypaste und {{1/2 TL}} Kurkuma dazugeben und ca. 1 Min. mitrösten, bis es duftet.
 3. **Hähnchen anbraten:** Hähnchen dazugeben und ca. 2 Min. rundherum anbraten.
-4. **Suppe köcheln:** Kokosmilch und Brühe angießen, aufkochen und ca. 10 Min. sanft köcheln lassen, bis das Hähnchen gar ist. Mit Sojasoße, Austernsoße und dem Saft von {{1/2}} Limette abschmecken. Zitronengras und Galgant herausnehmen.
+4. **Suppe köcheln:** Kokosmilch und Brühe angießen, aufkochen und ca. 10 Min. sanft köcheln lassen, bis das Hähnchen gar ist. Mit Sojasoße, nach Wunsch Austernsoße und dem Saft von {{1/2}} Limette abschmecken. Zitronengras und Galgant herausnehmen.
 5. **Servieren:** Suppe über die Nudeln schöpfen. Mit Frühlingszwiebeln, Röstzwiebeln und den übrigen Limettenspalten servieren.
 
 ## Tipps
